@@ -1,5 +1,63 @@
 [
  {
+  "found": 1796131925.0860114,
+  "ts": 1796131846,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Specialist",
+  "pos": "SEO Specialist",
+  "url": "https://djinni.co/jobs/858767-seo-specialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Devox Software",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "",
+  "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "досвід: від 3 р.",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796131925.0860114,
+  "ts": 1796131405,
+  "hits": [
+   "копірайтер*"
+  ],
+  "title": "Креативний копірайтер",
+  "pos": "Креативний копірайтер",
+  "url": "https://djinni.co/jobs/852199-kreativnii-kopiraiter/",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Djinni Marketing",
+  "location": "",
+  "company": "Idealer$",
+  "salary": "",
+  "format": "hybrid",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "формат: гібрид",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796126514.3401878,
   "ts": 1796044157,
   "hits": [
