@@ -1,5 +1,162 @@
 [
  {
+  "found": 1796123889,
+  "ts": 1796123889,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO просування сайту",
+  "pos": "SEO просування сайту",
+  "url": "https://freelancehunt.com/project/seo-prosuvannya-saytu/1667508.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796123815,
+  "ts": 1796123815,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Team Lead (iGaming)",
+  "pos": "SEO Team Lead (iGaming)",
+  "url": "https://djinni.co/jobs/854110-seo-team-lead-igaming/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Tribuna Digital",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796123811,
+  "ts": 1796123811,
+  "hits": [
+   "seo"
+  ],
+  "title": "Off-Page SEO Head / Linkbuilding Lead",
+  "pos": "Off-Page SEO Head / Linkbuilding Lead",
+  "url": "https://djinni.co/jobs/855997-off-page-seo-head-linkbuilding-lead/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Tribuna Digital",
+  "salary": "$2000–3000",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [
+   {
+    "source": "DOU SEO",
+    "url": "https://jobs.dou.ua/companies/tribuna-digital/vacancies/350858/?utm_source=jobsrss"
+   },
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/tribuna-digital/vacancies/350858/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
+  "found": 1796123000,
+  "ts": 1796123000,
+  "hits": [
+   "seo",
+   "копірайтер*"
+  ],
+  "title": "SEO Specialist (Middle) — US Home Services",
+  "pos": "SEO Specialist (Middle) — US Home Services",
+  "url": "https://djinni.co/jobs/818314-seo-specialist-middle-us-home-services/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Loona Agency",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "B2",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796122990,
+  "ts": 1796122990,
+  "hits": [
+   "seo"
+  ],
+  "title": "Marketing Team Lead (SEO, PPC, Content) — US Home Services",
+  "pos": "Marketing Team Lead (SEO, PPC, Content) — US Home Services",
+  "url": "https://djinni.co/jobs/859606-marketing-team-lead-seo-ppc-content-us-home-s/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni Marketing",
+  "location": "",
+  "company": "Loona Agency",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "B2",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796120631,
   "ts": 1796120631,
   "hits": [
@@ -8,6 +165,7 @@
    "content marketing"
   ],
   "title": "SEO specialist",
+  "pos": "SEO specialist",
   "url": "https://djinni.co/jobs/754575-seo-specialist/",
   "cats": [
    "🔎 SEO",
@@ -21,6 +179,10 @@
   "exp": "від 2 р.",
   "english": "Intermediate",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "",
   "also": [],
@@ -34,6 +196,7 @@
    "content manager"
   ],
   "title": "SMM / Marketing Manager / Content Manager",
+  "pos": "SMM / Marketing Manager / Content Manager",
   "url": "https://djinni.co/jobs/856420-smm-marketing-manager-content-manager/",
   "cats": [
    "🔎 SEO",
@@ -47,38 +210,13 @@
   "exp": "від 6 міс.",
   "english": "B2",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
-  "skip": "",
+  "skip": "не SEO-профіль: smm",
   "also": [],
-  "applied": false
- },
- {
-  "found": 1796117689,
-  "ts": 1796117689,
-  "hits": [
-   "seo"
-  ],
-  "title": "Off-Page SEO Head / Linkbuilding Lead в Tribuna Digital, $1500–3000, віддалено",
-  "url": "https://jobs.dou.ua/companies/tribuna-digital/vacancies/350858/?utm_source=jobsrss",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "DOU SEO",
-  "location": "",
-  "company": "Tribuna Digital",
-  "salary": "$1500–3000",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "kind": "job",
-  "skip": "рівень: lead",
-  "also": [
-   {
-    "source": "DOU (віддалено)",
-    "url": "https://jobs.dou.ua/companies/tribuna-digital/vacancies/350858/?utm_source=jobsrss"
-   }
-  ],
   "applied": false
  },
  {
@@ -88,6 +226,7 @@
    "seo"
   ],
   "title": "Исправление технических ошибок и SEO-оптимизация сайта",
+  "pos": "Исправление технических ошибок и SEO-оптимизация сайта",
   "url": "https://freelancehunt.com/project/vipravlennya-tehnichnih-pomilok-ta-seo-optimizatsiya-saytu/1667468.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
   "cats": [
    "🔎 SEO"
@@ -100,6 +239,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
   "also": [],
@@ -112,6 +255,7 @@
    "seo"
   ],
   "title": "Junior SEO specialist",
+  "pos": "Junior SEO specialist",
   "url": "https://djinni.co/jobs/847239-junior-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -124,6 +268,10 @@
   "exp": "від 6 міс.",
   "english": "",
   "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [],
@@ -136,6 +284,7 @@
    "seo"
   ],
   "title": "Head of SEO (iGaming)",
+  "pos": "Head of SEO (iGaming)",
   "url": "https://djinni.co/jobs/794641-head-of-seo-igaming/",
   "cats": [
    "🔎 SEO"
@@ -148,6 +297,10 @@
   "exp": "від 2 р.",
   "english": "",
   "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "рівень: head",
   "also": [],
@@ -160,6 +313,7 @@
    "seo"
   ],
   "title": "Manager, SEO",
+  "pos": "Manager, SEO",
   "url": "https://jobicy.com/jobs/158192-manager-seo",
   "cats": [
    "🔎 SEO"
@@ -172,6 +326,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
   "kind": "job",
   "skip": "локація: тільки USA",
   "also": [],
@@ -184,6 +342,7 @@
    "seo"
   ],
   "title": "Перенос лендинга на WordPress + 20 локальных SEO-страниц",
+  "pos": "Перенос лендинга на WordPress + 20 локальных SEO-страниц",
   "url": "https://freelancehunt.com/project/perenos-lendingu-na-wordpress/1667449.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
   "cats": [
    "🔎 SEO"
@@ -196,6 +355,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
   "also": [],
@@ -208,6 +371,7 @@
    "seo"
   ],
   "title": "SEO-аудит нового интернет-магазина косметики, бьюти-аксессуаров и товаров для взрослых",
+  "pos": "SEO-аудит нового интернет-магазина косметики, бьюти-аксессуаров и товаров для взрослых",
   "url": "https://freelancehunt.com/project/seo-audit-novogo-internet-magazinu-kosmetiki-byuti-aksessuariv/1667409.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
   "cats": [
    "🔎 SEO"
@@ -220,6 +384,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
   "also": [],
@@ -232,6 +400,7 @@
    "seo"
   ],
   "title": "Middle SEO Specialist",
+  "pos": "Middle SEO Specialist",
   "url": "https://djinni.co/jobs/839644-middle-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -244,6 +413,10 @@
   "exp": "від 2 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "сірі методи: pbn",
   "also": [],
@@ -256,6 +429,7 @@
    "seo"
   ],
   "title": "Ссылочное строительство для сайта клининговой компании в США (Локальное SEO)",
+  "pos": "Ссылочное строительство для сайта клининговой компании в США (Локальное SEO)",
   "url": "https://freelancehunt.com/project/link-building-dlya-saytu-kliningovoyi-kompaniyi/1667386.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
   "cats": [
    "🔎 SEO"
@@ -268,6 +442,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "аутріч / лінкбілдинг: ссылочн",
   "also": [],
@@ -280,6 +458,7 @@
    "seo"
   ],
   "title": "Комплексное ведение Google Ads, SEO и продвижение интернет-магазинов агротематики",
+  "pos": "Комплексное ведение Google Ads, SEO и продвижение интернет-магазинов агротематики",
   "url": "https://freelancehunt.com/project/kompleksne-vedennya-google-ads-seo-ta/1667383.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
   "cats": [
    "🔎 SEO"
@@ -292,6 +471,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
   "also": [],
@@ -305,6 +488,7 @@
    "seo-спеціаліст*"
   ],
   "title": "Middle SEO Specialist в Frank Agency, за кордоном, віддалено",
+  "pos": "Middle SEO Specialist",
   "url": "https://jobs.dou.ua/companies/frank-agency/vacancies/381451/?utm_source=jobsrss",
   "cats": [
    "🔎 SEO"
@@ -317,10 +501,15 @@
   "exp": "Від 1 року",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1796050162,
@@ -330,6 +519,7 @@
    "copywriter*"
   ],
   "title": "SEO Copywriter в Performics Ukraine, Київ",
+  "pos": "SEO Copywriter",
   "url": "https://jobs.dou.ua/companies/performics-ukraine/vacancies/381436/?utm_source=jobsrss",
   "cats": [
    "🔎 SEO",
@@ -343,6 +533,10 @@
   "exp": "3+ роки досвіду",
   "english": "Upper-Intermediate",
   "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "формат: не вказано remote",
   "also": [],
@@ -355,6 +549,7 @@
    "seo"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/860433-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -367,6 +562,10 @@
   "exp": "від 5 р.",
   "english": "",
   "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "досвід: від 5 р.",
   "also": [],
@@ -379,6 +578,7 @@
    "seo"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/819471-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -391,10 +591,15 @@
   "exp": "від 2 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1796050041,
@@ -403,6 +608,7 @@
    "seo"
   ],
   "title": "Senior SEO Specialist",
+  "pos": "Senior SEO Specialist",
   "url": "https://djinni.co/jobs/832558-senior-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -415,6 +621,10 @@
   "exp": "від 5 р.",
   "english": "B1",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "рівень: senior",
   "also": [],
@@ -428,6 +638,7 @@
    "organic growth"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/860399-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -440,6 +651,10 @@
   "exp": "від 3 р.",
   "english": "intermediate",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "досвід: від 3 р.",
   "also": [],
@@ -453,6 +668,7 @@
    "копірайтер*"
   ],
   "title": "Junior SEO Specialist в EVO, до $660, Київ, Чернігів, віддалено",
+  "pos": "Junior SEO Specialist",
   "url": "https://jobs.dou.ua/companies/evo/vacancies/381386/?utm_source=jobsrss",
   "cats": [
    "🔎 SEO",
@@ -466,6 +682,10 @@
   "exp": "Від 6 місяців",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "зарплата: до $660",
   "also": [],
@@ -478,6 +698,7 @@
    "seo"
   ],
   "title": "SEO Specialist (Review / iGaming )",
+  "pos": "SEO Specialist (Review / iGaming )",
   "url": "https://djinni.co/jobs/860345-seo-specialist-review-igaming/",
   "cats": [
    "🔎 SEO"
@@ -490,10 +711,15 @@
   "exp": "від 1 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1796032258,
@@ -503,6 +729,7 @@
    "seo-спеціаліст*"
   ],
   "title": "Senior SEO Specialist",
+  "pos": "Senior SEO Specialist",
   "url": "https://djinni.co/jobs/851914-senior-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -515,6 +742,10 @@
   "exp": "від 2 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "рівень: senior",
   "also": [],
@@ -528,6 +759,7 @@
    "copywriter*"
   ],
   "title": "Strong Middle / Senior SEO Specialist",
+  "pos": "Strong Middle / Senior SEO Specialist",
   "url": "https://djinni.co/jobs/721914-strong-middle-senior-seo-specialist/",
   "cats": [
    "🔎 SEO",
@@ -541,6 +773,10 @@
   "exp": "від 4 р.",
   "english": "B1",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "сірі методи: pbn",
   "also": [],
@@ -553,6 +789,7 @@
    "seo"
   ],
   "title": "Junior SEO Specialist (Trustpilot,Reputation Management)",
+  "pos": "Junior SEO Specialist (Trustpilot,Reputation Management)",
   "url": "https://djinni.co/jobs/860319-junior-seo-specialist-trustpilot-reputation-m/",
   "cats": [
    "🔎 SEO"
@@ -565,6 +802,10 @@
   "exp": "від 6 міс.",
   "english": "B2",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [
@@ -573,7 +814,8 @@
     "url": "https://jobs.dou.ua/companies/traffic-gate/vacancies/381372/?utm_source=jobsrss"
    }
   ],
-  "applied": true
+  "applied": true,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1796029777,
@@ -583,6 +825,7 @@
    "контент-менеджер*"
   ],
   "title": "Контент-менеджер сайтів",
+  "pos": "Контент-менеджер сайтів",
   "url": "https://djinni.co/jobs/855629-kontent-menedzher-saitiv/",
   "cats": [
    "🔎 SEO",
@@ -596,6 +839,10 @@
   "exp": "від 1 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "зарплата: $700–900",
   "also": [],
@@ -608,6 +855,7 @@
    "seo"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/837138-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -620,10 +868,15 @@
   "exp": "від 2 р.",
   "english": "Intermediate",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1796026842,
@@ -633,6 +886,7 @@
    "content marketing"
   ],
   "title": "TraceAir: Content Marketing Specialist",
+  "pos": "Content Marketing Specialist",
   "url": "https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist",
   "cats": [
    "🔎 SEO",
@@ -646,6 +900,10 @@
   "exp": "4 years of experience",
   "english": "",
   "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
   "kind": "job",
   "skip": "досвід: 4 years of experience",
   "also": [],
@@ -658,6 +916,7 @@
    "seo"
   ],
   "title": "SEO-Specialist (TrustPilot)",
+  "pos": "SEO-Specialist (TrustPilot)",
   "url": "https://djinni.co/jobs/850575-seo-specialist-trustpilot/",
   "cats": [
    "🔎 SEO"
@@ -670,6 +929,10 @@
   "exp": "від 2 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "сірі методи: parasite",
   "also": [],
@@ -682,6 +945,7 @@
    "seo"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/857290-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -694,10 +958,15 @@
   "exp": "від 2 р.",
   "english": "Intermediate",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1795923019,
@@ -707,6 +976,7 @@
    "organic growth"
   ],
   "title": "Organic Growth Manager, SEO & AEO",
+  "pos": "Organic Growth Manager, SEO & AEO",
   "url": "https://jobicy.com/jobs/157735-organic-growth-manager-seo-aeo",
   "cats": [
    "🔎 SEO"
@@ -719,6 +989,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
   "kind": "job",
   "skip": "локація: тільки USA",
   "also": [],
@@ -732,6 +1006,7 @@
    "organic growth"
   ],
   "title": "SEO Specialist в JustMarkets Tech, віддалено",
+  "pos": "SEO Specialist",
   "url": "https://jobs.dou.ua/companies/justmarkets/vacancies/378053/?utm_source=jobsrss",
   "cats": [
    "🔎 SEO"
@@ -744,6 +1019,10 @@
   "exp": "3+ years of hands-on SEO experience",
   "english": "Upper-Intermediate",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
   "kind": "job",
   "skip": "досвід: 3+ years of hands-on SEO experience",
   "also": [],
@@ -756,6 +1035,7 @@
    "seo"
   ],
   "title": "Middle Cross-brand SEO Specialist",
+  "pos": "Middle Cross-brand SEO Specialist",
   "url": "https://djinni.co/jobs/846789-middle-cross-brand-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -768,10 +1048,15 @@
   "exp": "від 1 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1795787012,
@@ -780,6 +1065,7 @@
    "seo"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/646057-seo-specialist/",
   "cats": [
    "🔎 SEO"
@@ -792,10 +1078,15 @@
   "exp": "від 2 р.",
   "english": "",
   "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796123988.2627993
  },
  {
   "found": 1795785155,
@@ -804,6 +1095,7 @@
    "seo"
   ],
   "title": "AdSense Specialist, SEO-оптимізатор",
+  "pos": "AdSense Specialist, SEO-оптимізатор",
   "url": "https://djinni.co/jobs/842429-adsense-specialist-seo-optimizator/",
   "cats": [
    "🔎 SEO"
@@ -816,8 +1108,12 @@
   "exp": "від 2 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
-  "skip": "",
+  "skip": "не SEO-профіль: adsense",
   "also": [],
   "applied": false
  },
@@ -828,6 +1124,7 @@
    "seo"
   ],
   "title": "Associate GEO and SEO Specialist",
+  "pos": "Associate GEO and SEO Specialist",
   "url": "https://jobicy.com/jobs/164551-associate-geo-and-seo-specialist",
   "cats": [
    "🔎 SEO"
@@ -840,6 +1137,10 @@
   "exp": "",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
   "kind": "job",
   "skip": "локація: тільки USA",
   "also": [],
@@ -853,6 +1154,7 @@
    "копірайтер*"
   ],
   "title": "SEO Specialist в DigitalArt, Одеса, віддалено",
+  "pos": "SEO Specialist",
   "url": "https://jobs.dou.ua/companies/digitalart/vacancies/381240/?utm_source=jobsrss",
   "cats": [
    "🔎 SEO",
@@ -866,6 +1168,10 @@
   "exp": "5 року комерційного досвіду",
   "english": "B1",
   "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "досвід: 5 року комерційного досвіду",
   "also": [],
@@ -879,6 +1185,7 @@
    "копірайтер*"
   ],
   "title": "SEO Specialist",
+  "pos": "SEO Specialist",
   "url": "https://djinni.co/jobs/860117-seo-specialist/",
   "cats": [
    "🔎 SEO",
@@ -892,6 +1199,10 @@
   "exp": "від 2 р.",
   "english": "B1",
   "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "",
   "also": [],
@@ -905,6 +1216,7 @@
    "копірайтер*"
   ],
   "title": "Middle SEO",
+  "pos": "Middle SEO",
   "url": "https://djinni.co/jobs/851776-middle-seo/",
   "cats": [
    "🔎 SEO",
@@ -918,6 +1230,10 @@
   "exp": "від 2 р.",
   "english": "",
   "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "сірі методи: pbn",
   "also": [],
@@ -932,6 +1248,7 @@
    "копірайтер*"
   ],
   "title": "SEO Traffic Specialist — iGaming",
+  "pos": "SEO Traffic Specialist — iGaming",
   "url": "https://djinni.co/jobs/860042-seo-traffic-specialist-igaming/",
   "cats": [
    "🔎 SEO",
@@ -945,6 +1262,10 @@
   "exp": "від 3 р.",
   "english": "",
   "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
   "kind": "job",
   "skip": "сірі методи: pbn",
   "also": [],
