@@ -1,5 +1,37 @@
 [
  {
+  "found": 1796124718.9629965,
+  "ts": 1796124340,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "копірайтер*"
+  ],
+  "title": "SEO Specialist (Gambling)",
+  "pos": "SEO Specialist (Gambling)",
+  "url": "https://djinni.co/jobs/860590-seo-specialist-gambling/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Traffic Jet",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: pbn",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796123889,
   "ts": 1796123889,
   "hits": [
@@ -1206,7 +1238,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796124718.963292
  },
  {
   "found": 1795764794,
