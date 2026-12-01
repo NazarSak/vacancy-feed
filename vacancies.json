@@ -1,5 +1,39 @@
 [
  {
+  "found": 1796133713.963619,
+  "ts": 1796132254,
+  "hits": [
+   "seo"
+  ],
+  "title": "Strong Middle SEO Specialist | Maranello в Boosta, віддалено",
+  "pos": "Strong Middle SEO Specialist | Maranello",
+  "url": "https://jobs.dou.ua/companies/boosta/vacancies/375122/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Boosta",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: дроп-домен",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/boosta/vacancies/375122/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1796131925.0860114,
   "ts": 1796131846,
   "hits": [
@@ -395,7 +429,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796133713.9639173
  },
  {
   "found": 1796103817,
