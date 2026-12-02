@@ -1,5 +1,75 @@
 [
  {
+  "found": 1796203914.634394,
+  "ts": 1796203800.0,
+  "hits": [
+   "seo",
+   "content manager",
+   "content marketing"
+  ],
+  "title": "Відповідь експертки на резюме ↑",
+  "pos": "Відповідь експертки на резюме ↑",
+  "url": "https://t.me/happymonday/12490",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "TG: Happy Monday",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796203914.634394,
+  "ts": 1796203684,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO and Growth Marketing Manager",
+  "pos": "SEO and Growth Marketing Manager",
+  "url": "https://djinni.co/jobs/860726-seo-and-growth-marketing-manager/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni Marketing",
+  "location": "",
+  "company": "Devox Software",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 4 р.",
+  "english": "Upper-Intermediate",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "досвід: від 4 р.",
+  "also": [
+   {
+    "source": "DOU Marketing (віддалено)",
+    "url": "https://jobs.dou.ua/companies/devox-software/vacancies/381656/?utm_source=jobsrss"
+   },
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/devox-software/vacancies/381656/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1796201318,
   "ts": 1796201318,
   "hits": [
@@ -1289,7 +1359,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1796050041,
@@ -1379,7 +1450,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1796034484,
@@ -1408,7 +1480,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1796032258,
@@ -1503,7 +1576,8 @@
     "url": "https://jobs.dou.ua/companies/traffic-gate/vacancies/381372/?utm_source=jobsrss"
    }
   ],
-  "applied": true
+  "applied": true,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1796029777,
@@ -1534,7 +1608,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1796028098,
@@ -1563,7 +1638,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1796026842,
@@ -1652,7 +1728,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1795923019,
@@ -1771,7 +1848,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796203914.6346521
  },
  {
   "found": 1795791502,
