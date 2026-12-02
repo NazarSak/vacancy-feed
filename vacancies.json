@@ -1884,7 +1884,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796207518.5240061
  },
  {
   "found": 1795787012,
@@ -1913,7 +1914,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796207518.5240061
  },
  {
   "found": 1795785155,
@@ -2000,6 +2002,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796207518.5240061
  }
 ]
