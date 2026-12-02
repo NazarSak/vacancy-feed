@@ -1,5 +1,36 @@
 [
  {
+  "found": 1796225519.5399215,
+  "ts": 1796225052,
+  "hits": [
+   "seo",
+   "content writer"
+  ],
+  "title": "Entry level Content Writer needed for new task",
+  "pos": "Entry level Content Writer needed for new task",
+  "url": "https://www.freelancer.com/projects/blog-writing/Entry-level-Content-Writer-needed-40847032",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796223728.0382526,
   "ts": 1796223699,
   "hits": [
@@ -450,7 +481,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796225519.5402515
  },
  {
   "found": 1796203684,
