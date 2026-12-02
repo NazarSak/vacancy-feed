@@ -1,5 +1,151 @@
 [
  {
+  "found": 1796223728.0382526,
+  "ts": 1796223699,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Engaging IG & FB Content Writer",
+  "pos": "Engaging IG & FB Content Writer",
+  "url": "https://www.freelancer.com/projects/copywriting/Engaging-Content-Writer",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "12500–37500 INR",
+  "format": "",
+  "exp": "",
+  "english": "fluent English",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796223728.0382526,
+  "ts": 1796223199,
+  "hits": [
+   "seo"
+  ],
+  "title": "Ecommerce Store SEO Traffic Boost",
+  "pos": "Ecommerce Store SEO Traffic Boost",
+  "url": "https://www.freelancer.com/projects/keyword-research/Ecommerce-Store-SEO-Traffic-Boost",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "1500–12500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796223728.0382526,
+  "ts": 1796222503,
+  "hits": [
+   "seo"
+  ],
+  "title": "Senior SEO Specialist",
+  "pos": "Senior SEO Specialist",
+  "url": "https://djinni.co/jobs/838486-senior-seo-specialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Kraken Leads",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 4 р.",
+  "english": "Intermediate",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: senior",
+  "also": [],
+  "applied": true
+ },
+ {
+  "found": 1796223728.0382526,
+  "ts": 1796222503,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO Team Lead (iGaming)",
+  "pos": "SEO Team Lead (iGaming)",
+  "url": "https://djinni.co/jobs/838484-seo-team-lead-igaming/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Kraken Leads",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 4 р.",
+  "english": "Upper-Intermediate",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [],
+  "applied": true
+ },
+ {
+  "found": 1796223728.0382526,
+  "ts": 1796222502,
+  "hits": [
+   "seo"
+  ],
+  "title": "Middle SEO Specialist",
+  "pos": "Middle SEO Specialist",
+  "url": "https://djinni.co/jobs/838470-middle-seo-specialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Kraken Leads",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "Intermediate",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": true
+ },
+ {
   "found": 1796221926.0140574,
   "ts": 1796221035,
   "hits": [
@@ -400,7 +546,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796223728.0387404
  },
  {
   "found": 1796200023,
