@@ -1,5 +1,36 @@
 [
  {
+  "found": 1796205743.1690688,
+  "ts": 1796205440,
+  "hits": [
+   "seo",
+   "content marketing"
+  ],
+  "title": "Marketing Manager (Content & SEO/AEO) в Label Your Data, Київ, за кордоном, віддалено",
+  "pos": "Marketing Manager (Content & SEO/AEO)",
+  "url": "https://jobs.dou.ua/companies/label-your-data/vacancies/381667/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU Marketing (віддалено)",
+  "location": "",
+  "company": "Label Your Data",
+  "salary": "",
+  "format": "remote",
+  "exp": "3+ years of experience",
+  "english": "C1",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "англійська C1+: c1",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796203800.0,
   "ts": 1796203800.0,
   "hits": [
@@ -1334,7 +1365,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1796050041,
@@ -1424,7 +1456,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1796034484,
@@ -1453,7 +1486,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1796032258,
@@ -1548,7 +1582,8 @@
     "url": "https://jobs.dou.ua/companies/traffic-gate/vacancies/381372/?utm_source=jobsrss"
    }
   ],
-  "applied": true
+  "applied": true,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1796029777,
@@ -1579,7 +1614,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1796028098,
@@ -1608,7 +1644,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1796026842,
@@ -1697,7 +1734,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1795923019,
@@ -1816,7 +1854,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796205743.1694772
  },
  {
   "found": 1795791502,
