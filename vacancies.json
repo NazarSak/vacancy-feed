@@ -1,5 +1,63 @@
 [
  {
+  "found": 1796245334.2615368,
+  "ts": 1796245162,
+  "hits": [
+   "контент-менеджер*"
+  ],
+  "title": "SMM-стратег / контент-менеджер для польской компании: Facebook и Instagram",
+  "pos": "SMM-стратег / контент-менеджер для польской компании: Facebook и Instagram",
+  "url": "https://freelancehunt.com/project/smm-strateg-kontent-menedzher-dlya-polskoyi-kompaniyi/1667826.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "не SEO-профіль: smm",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796245334.2615368,
+  "ts": 1796245060,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO и GEO/AEO-продвижение сайта ASO.Marketing на рынке Украины",
+  "pos": "SEO и GEO/AEO-продвижение сайта ASO.Marketing на рынке Украины",
+  "url": "https://freelancehunt.com/project/seo-ta-geo-aeo-prosuvannya-saytu-aso-marketing-na/1667825.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "не SEO-профіль: aso",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796241728.853219,
   "ts": 1796240951,
   "hits": [
@@ -468,7 +526,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1796245334.2619822
  },
  {
   "found": 1796221926.0140574,
@@ -875,7 +934,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796223728.0387404
+  "checked": 1796245334.2619822
  },
  {
   "found": 1796200023,
