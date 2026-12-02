@@ -1,6 +1,6 @@
 [
  {
-  "found": 1796203914.634394,
+  "found": 1796203800.0,
   "ts": 1796203800.0,
   "hits": [
    "seo",
@@ -32,7 +32,7 @@
   "applied": false
  },
  {
-  "found": 1796203914.634394,
+  "found": 1796203684,
   "ts": 1796203684,
   "hits": [
    "seo"
@@ -58,6 +58,10 @@
   "kind": "job",
   "skip": "досвід: від 4 р.",
   "also": [
+   {
+    "source": "DOU SEO",
+    "url": "https://jobs.dou.ua/companies/devox-software/vacancies/381656/?utm_source=jobsrss"
+   },
    {
     "source": "DOU Marketing (віддалено)",
     "url": "https://jobs.dou.ua/companies/devox-software/vacancies/381656/?utm_source=jobsrss"
@@ -304,7 +308,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796174432,
@@ -372,7 +376,7 @@
    }
   ],
   "applied": false,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796166420,
@@ -490,7 +494,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796143211,
@@ -697,7 +701,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796131405,
@@ -940,7 +944,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796122990,
@@ -1002,7 +1006,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796119289,
@@ -1065,35 +1069,6 @@
   "applied": false
  },
  {
-  "found": 1796113875,
-  "ts": 1796113875,
-  "hits": [
-   "seo"
-  ],
-  "title": "Исправление технических ошибок и SEO-оптимизация сайта",
-  "pos": "Исправление технических ошибок и SEO-оптимизация сайта",
-  "url": "https://freelancehunt.com/project/vipravlennya-tehnichnih-pomilok-ta-seo-optimizatsiya-saytu/1667468.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancehunt",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
   "found": 1796110701,
   "ts": 1796110701,
   "hits": [
@@ -1121,7 +1096,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796109507,
@@ -1270,7 +1245,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796203522.6043544
+  "checked": 1796204890.3028622
  },
  {
   "found": 1796050162,
@@ -1359,8 +1334,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796203914.6346521
+  "applied": false
  },
  {
   "found": 1796050041,
@@ -1450,8 +1424,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796203914.6346521
+  "applied": false
  },
  {
   "found": 1796034484,
@@ -1480,8 +1453,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true,
-  "checked": 1796203914.6346521
+  "applied": true
  },
  {
   "found": 1796032258,
@@ -1576,8 +1548,7 @@
     "url": "https://jobs.dou.ua/companies/traffic-gate/vacancies/381372/?utm_source=jobsrss"
    }
   ],
-  "applied": true,
-  "checked": 1796203914.6346521
+  "applied": true
  },
  {
   "found": 1796029777,
@@ -1608,8 +1579,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796203914.6346521
+  "applied": false
  },
  {
   "found": 1796028098,
@@ -1638,8 +1608,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true,
-  "checked": 1796203914.6346521
+  "applied": true
  },
  {
   "found": 1796026842,
@@ -1728,8 +1697,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796203914.6346521
+  "applied": false
  },
  {
   "found": 1795923019,
@@ -1848,8 +1816,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796203914.6346521
+  "applied": false
  },
  {
   "found": 1795791502,
@@ -1964,6 +1931,35 @@
   "lang": "EN",
   "kind": "job",
   "skip": "локація: тільки USA",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1795781751.0,
+  "ts": 1795781751.0,
+  "hits": [
+   "seo"
+  ],
+  "title": "🔍 SEO / SERM-специалист | Brazil + LATAM",
+  "pos": "🔍 SEO / SERM-специалист | Brazil + LATAM",
+  "url": "https://t.me/partnerkin_job/4006",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "TG: Партнеркин (iGaming)",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
   "also": [],
   "applied": false
  }
