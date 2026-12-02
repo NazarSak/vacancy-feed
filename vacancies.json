@@ -1,6 +1,93 @@
 [
  {
-  "found": 1796214722.186899,
+  "found": 1796215659.5201688,
+  "ts": 1796202503.0,
+  "hits": [
+   "контент-менеджер*"
+  ],
+  "title": "SEA TREK шукає SMM-спеціаліста / контент-менеджера",
+  "pos": "SEA TREK шукає SMM-спеціаліста / контент-менеджера",
+  "url": "https://t.me/smmbunker/497043",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Чат: SMM-укриття",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "не SEO-профіль: smm",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796215659.5201688,
+  "ts": 1796143800.0,
+  "hits": [
+   "seo"
+  ],
+  "title": "Привіт! Я Назар, розвиваю молодий стартап LinguaRank: SEO-тексти й вичитка німецькою та французькою з редактором-носієм,",
+  "pos": "Привіт! Я Назар, розвиваю молодий стартап LinguaRank: SEO-тексти й вичитка німецькою та французькою з редактором-носієм,",
+  "url": "https://t.me/UkrainianStartups/17009",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Чат: Ukrainian Startup",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "інша мова: німецьк",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796215659.5201688,
+  "ts": 1796115598.0,
+  "hits": [
+   "копірайтер*"
+  ],
+  "title": "Шукаєте не просто копірайтера чи технаря, а архітектора воронок, який побудує систему стабільних продажів для вашого онл",
+  "pos": "Шукаєте не просто копірайтера чи технаря, а архітектора воронок, який побудує систему стабільних продажів для вашого онл",
+  "url": "https://t.me/inflow_digital/43925",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Чат: inFLOW Digital",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796213108.0,
   "ts": 1796213108.0,
   "hits": [
    "seo"
@@ -29,7 +116,7 @@
   "applied": false
  },
  {
-  "found": 1796212916.0641212,
+  "found": 1796212181,
   "ts": 1796212181,
   "hits": [
    "seo"
@@ -58,7 +145,7 @@
   "applied": false
  },
  {
-  "found": 1796212916.0641212,
+  "found": 1796211941,
   "ts": 1796211941,
   "hits": [
    "content producer",
@@ -93,7 +180,7 @@
   "applied": false
  },
  {
-  "found": 1796212916.0641212,
+  "found": 1796211119,
   "ts": 1796211119,
   "hits": [
    "seo",
@@ -123,36 +210,7 @@
   "applied": false
  },
  {
-  "found": 1796209316.682046,
-  "ts": 1796209090,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO / AEO Specialist (AI Search, FinTech)",
-  "pos": "SEO / AEO Specialist (AI Search, FinTech)",
-  "url": "https://djinni.co/jobs/860750-seo-aeo-specialist-ai-search-fintech/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Devix",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "B2",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796205743.1690688,
+  "found": 1796205440,
   "ts": 1796205440,
   "hits": [
    "seo",
@@ -165,7 +223,7 @@
    "🔎 SEO",
    "✍️ Контент"
   ],
-  "source": "DOU Marketing (віддалено)",
+  "source": "DOU SEO",
   "location": "",
   "company": "Label Your Data",
   "salary": "",
@@ -179,7 +237,12 @@
   "lang": "EN",
   "kind": "job",
   "skip": "англійська C1+: c1",
-  "also": [],
+  "also": [
+   {
+    "source": "DOU Marketing (віддалено)",
+    "url": "https://jobs.dou.ua/companies/label-your-data/vacancies/381667/?utm_source=jobsrss"
+   }
+  ],
   "applied": false
  },
  {
@@ -247,10 +310,6 @@
    },
    {
     "source": "DOU Marketing (віддалено)",
-    "url": "https://jobs.dou.ua/companies/devox-software/vacancies/381656/?utm_source=jobsrss"
-   },
-   {
-    "source": "DOU (віддалено)",
     "url": "https://jobs.dou.ua/companies/devox-software/vacancies/381656/?utm_source=jobsrss"
    }
   ],
@@ -491,7 +550,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796174432,
@@ -552,14 +611,9 @@
   "lang": "EN",
   "kind": "job",
   "skip": "",
-  "also": [
-   {
-    "source": "DOU (віддалено)",
-    "url": "https://jobs.dou.ua/companies/testomatio/vacancies/377336/?utm_source=jobsrss"
-   }
-  ],
+  "also": [],
   "applied": false,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796166420,
@@ -677,7 +731,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796143211,
@@ -799,35 +853,6 @@
   "applied": false
  },
  {
-  "found": 1796132381,
-  "ts": 1796132381,
-  "hits": [
-   "seo"
-  ],
-  "title": "Cleaning Service SEO & Marketing",
-  "pos": "Cleaning Service SEO & Marketing",
-  "url": "https://www.freelancer.com/projects/google-ads/Cleaning-Service-SEO-Marketing",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
   "found": 1796132254,
   "ts": 1796132254,
   "hits": [
@@ -884,7 +909,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796131405,
@@ -912,64 +937,6 @@
   "lang": "UA/RU",
   "kind": "job",
   "skip": "формат: гібрид",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796124832,
-  "ts": 1796124832,
-  "hits": [
-   "seo"
-  ],
-  "title": "Looking for Web Developers / SEO Freelancers with Existing Clients",
-  "pos": "Looking for Web Developers / SEO Freelancers with Existing Clients",
-  "url": "https://www.freelancer.com/projects/web-development/Looking-for-Web-Developers-SEO",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "10–30 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796124439,
-  "ts": 1796124439,
-  "hits": [
-   "seo"
-  ],
-  "title": "Ecommerce SEO Sales Boost",
-  "pos": "Ecommerce SEO Sales Boost",
-  "url": "https://www.freelancer.com/projects/content-marketing/Ecommerce-SEO-Sales-Boost",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
   "also": [],
   "applied": false
  },
@@ -1127,7 +1094,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796122990,
@@ -1189,7 +1156,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796119289,
@@ -1279,38 +1246,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796204890.3028622
- },
- {
-  "found": 1796109507,
-  "ts": 1796109507,
-  "hits": [
-   "seo",
-   "content writer"
-  ],
-  "title": "SMM & Content Writer в Noltic, Львів, Вроцлав (Польща), віддалено",
-  "pos": "SMM & Content Writer",
-  "url": "https://jobs.dou.ua/companies/noltic/vacancies/381490/?utm_source=jobsrss",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "DOU Marketing (віддалено)",
-  "location": "",
-  "company": "Noltic",
-  "salary": "",
-  "format": "remote",
-  "exp": "1+ years of experience",
-  "english": "Advanced",
-  "test": false,
-  "portfolio": true,
-  "cases": true,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "не SEO-профіль: smm",
-  "also": [],
-  "applied": false
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796103817,
@@ -1428,7 +1364,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796204890.3028622
+  "checked": 1796215659.5206537
  },
  {
   "found": 1796050162,
@@ -1517,8 +1453,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796205743.1694772
+  "applied": false
  },
  {
   "found": 1796050041,
@@ -1539,36 +1474,6 @@
   "format": "remote",
   "exp": "від 5 р.",
   "english": "B1",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: senior",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796044157,
-  "ts": 1796044157,
-  "hits": [
-   "seo",
-   "organic growth"
-  ],
-  "title": "Senior SEO Specialist",
-  "pos": "Senior SEO Specialist",
-  "url": "https://djinni.co/jobs/860399-senior-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "TrueGroup",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 3 р.",
-  "english": "intermediate",
   "test": false,
   "portfolio": false,
   "cases": false,
@@ -1608,8 +1513,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796205743.1694772
+  "applied": false
  },
  {
   "found": 1796034484,
@@ -1638,8 +1542,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true,
-  "checked": 1796205743.1694772
+  "applied": true
  },
  {
   "found": 1796032258,
@@ -1734,8 +1637,7 @@
     "url": "https://jobs.dou.ua/companies/traffic-gate/vacancies/381372/?utm_source=jobsrss"
    }
   ],
-  "applied": true,
-  "checked": 1796205743.1694772
+  "applied": true
  },
  {
   "found": 1796029777,
@@ -1766,8 +1668,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796205743.1694772
+  "applied": false
  },
  {
   "found": 1796028098,
@@ -1796,8 +1697,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true,
-  "checked": 1796205743.1694772
+  "applied": true
  },
  {
   "found": 1796026842,
@@ -1886,8 +1786,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796205743.1694772
+  "applied": false
  },
  {
   "found": 1795923019,
@@ -2006,8 +1905,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796205743.1694772
+  "applied": false
  },
  {
   "found": 1795791502,
@@ -2036,8 +1934,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true,
-  "checked": 1796207518.5240061
+  "applied": true
  },
  {
   "found": 1795787012,
@@ -2066,8 +1963,7 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false,
-  "checked": 1796207518.5240061
+  "applied": false
  },
  {
   "found": 1795785155,
@@ -2126,35 +2022,5 @@
   "skip": "локація: тільки USA",
   "also": [],
   "applied": false
- },
- {
-  "found": 1795781751.0,
-  "ts": 1795781751.0,
-  "hits": [
-   "seo"
-  ],
-  "title": "🔍 SEO / SERM-специалист | Brazil + LATAM",
-  "pos": "🔍 SEO / SERM-специалист | Brazil + LATAM",
-  "url": "https://t.me/partnerkin_job/4006",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "TG: Партнеркин (iGaming)",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1796207518.5240061
  }
 ]
