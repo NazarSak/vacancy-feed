@@ -1,5 +1,63 @@
 [
  {
+  "found": 1796202113.0943553,
+  "ts": 1796200684,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Specialist",
+  "pos": "SEO Specialist",
+  "url": "https://djinni.co/jobs/860723-seo-specialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Quark Affiliates",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "досвід: від 3 р.",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796202113.0943553,
+  "ts": 1796200023,
+  "hits": [
+   "seo"
+  ],
+  "title": "Senior SEO Specialist (E-commerce & GEO) в Hill Ceramic (UA Data Back Office), $2100–3500, Львів",
+  "pos": "Senior SEO Specialist (E-commerce & GEO)",
+  "url": "https://jobs.dou.ua/companies/ukraine-data-backoffice/vacancies/381645/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Hill Ceramic (UA Data Back Office)",
+  "salary": "$2100–3500",
+  "format": "office",
+  "exp": "5+ років досвіду",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: senior",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796191310.361131,
   "ts": 1796190399,
   "hits": [
@@ -59,7 +117,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796202113.0946257
  },
  {
   "found": 1796175109.5223105,
