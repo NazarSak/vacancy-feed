@@ -1,5 +1,65 @@
 [
  {
+  "found": 1796331727.2383206,
+  "ts": 1796331606,
+  "hits": [
+   "seo"
+  ],
+  "title": "Plan Left: Senior Ads & SEO Manager (Full-Time, Remote)",
+  "pos": "Senior Ads & SEO Manager (Full-Time, Remote)",
+  "url": "https://weworkremotely.com/remote-jobs/plan-left-senior-ads-seo-manager-full-time-remote",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "We Work Remotely",
+  "location": "",
+  "company": "Plan Left",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "рівень: senior",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796331727.2383206,
+  "ts": 1796331404,
+  "hits": [
+   "seo",
+   "content specialist"
+  ],
+  "title": "Sports Construction SEO Content Overhaul",
+  "pos": "Sports Construction SEO Content Overhaul",
+  "url": "https://www.freelancer.com/projects/keyword-research/Sports-Construction-SEO-Content-Overhaul",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "1500–3000 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796322727.3178437,
   "ts": 1796321990,
   "hits": [
@@ -266,7 +326,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796304730.0241168,
@@ -1602,7 +1663,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796213108.0,
@@ -2972,10 +3033,11 @@
   "employment": "full-time",
   "lang": "EN",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [],
   "applied": false,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524,
+  "closed": true
  },
  {
   "found": 1796050041,
@@ -3036,7 +3098,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796034484,
@@ -3066,7 +3128,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796032258,
@@ -3162,7 +3224,7 @@
    }
   ],
   "applied": true,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796029777,
@@ -3194,7 +3256,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796028098,
@@ -3224,7 +3286,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796308334.000035
+  "checked": 1796331727.2387524
  },
  {
   "found": 1796026842,
