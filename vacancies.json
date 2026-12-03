@@ -1,5 +1,68 @@
 [
  {
+  "found": 1796304730.0241168,
+  "ts": 1796303048,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Experience content writer needed for new task entry level allowed",
+  "pos": "Experience content writer needed for new task entry level allowed",
+  "url": "https://www.freelancer.com/projects/blog-writing/Experience-content-writer-needed-for",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796304730.0241168,
+  "ts": 1796302052,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Specialist в Futurra Group, Київ, за кордоном, віддалено",
+  "pos": "SEO Specialist",
+  "url": "https://jobs.dou.ua/companies/futurra-group/vacancies/381865/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Futurra Group",
+  "salary": "",
+  "format": "remote",
+  "exp": "2+ роки комерційного досвіду",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: pbn",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/futurra-group/vacancies/381865/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1796299324.8827012,
   "ts": 1796298182,
   "hits": [
@@ -1363,7 +1426,7 @@
    }
   ],
   "applied": false,
-  "checked": 1796279547.1727753
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796211119,
@@ -1738,7 +1801,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796174432,
@@ -1801,7 +1864,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796166420,
@@ -1919,7 +1982,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796143211,
@@ -2097,7 +2160,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796131405,
@@ -2282,7 +2345,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796122990,
@@ -2344,7 +2407,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796119289,
@@ -2434,7 +2497,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796283127.4401612
+  "checked": 1796304730.0245473
  },
  {
   "found": 1796103817,
