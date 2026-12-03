@@ -1,184 +1,184 @@
 {
  "Djinni SEO": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 100,
   "error": ""
  },
  "Djinni Marketing": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 100,
   "error": ""
  },
  "DOU SEO": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 25,
   "error": ""
  },
  "DOU Marketing (віддалено)": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 25,
   "error": ""
  },
  "DOU (віддалено)": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 25,
   "error": ""
  },
  "Freelancehunt": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 50,
   "error": ""
  },
  "Jobicy SEO": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 22,
   "error": ""
  },
  "We Work Remotely": {
-  "checked": 1796326310.4632192,
-  "ok": true,
+  "checked": 1796328099.4041455,
+  "ok": false,
   "last_ok": 1796326310.4632192,
   "count": 503,
-  "error": ""
+  "error": "503 Server Error: Service Unavailable for url: https://weworkremotely.com/categories/remote-sales-and-marketing-jobs.rss"
  },
  "RemoteOK SEO": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 3,
   "error": ""
  },
  "Remotive": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 15,
   "error": ""
  },
  "ClickOut Media": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 1,
   "error": ""
  },
  "TG: Happy Monday": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 6,
   "error": ""
  },
  "TG: Lobby X": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 13,
   "error": ""
  },
  "Freelance.ua": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 30,
   "error": ""
  },
  "Freelancer.com": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
-  "count": 144,
+  "last_ok": 1796328099.4041455,
+  "count": 143,
   "error": ""
  },
  "TG: SEO Jobs": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 20,
   "error": ""
  },
  "TG: SEO Робота": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 20,
   "error": ""
  },
  "TG: Партнеркин (iGaming)": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 20,
   "error": ""
  },
  "Чат: inFLOW Digital": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
-  "count": 35,
+  "last_ok": 1796328099.4041455,
+  "count": 36,
   "error": ""
  },
  "Чат: inFLOW Talks": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 53,
   "error": ""
  },
  "Чат: LOGGER": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 1,
   "error": ""
  },
  "Чат: Baza Trainee": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 1,
   "error": ""
  },
  "Чат: Стартапнутий": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 48,
   "error": ""
  },
  "Чат: SMM-укриття": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
-  "count": 39,
+  "last_ok": 1796328099.4041455,
+  "count": 38,
   "error": ""
  },
  "Чат: Шалений Digital": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
+  "last_ok": 1796328099.4041455,
   "count": 60,
   "error": ""
  },
  "Чат: Ukrainian Startup": {
-  "checked": 1796326310.4632192,
+  "checked": 1796328099.4041455,
   "ok": true,
-  "last_ok": 1796326310.4632192,
-  "count": 17,
+  "last_ok": 1796328099.4041455,
+  "count": 16,
   "error": ""
  }
 }
