@@ -1,5 +1,35 @@
 [
  {
+  "found": 1796311922.7543883,
+  "ts": 1796310704,
+  "hits": [
+   "seo",
+   "search engine optimization"
+  ],
+  "title": "Growth Leader, Full-Stack Developer and SEO Growth Leader all in one person.",
+  "pos": "Growth Leader, Full-Stack Developer and SEO Growth Leader all in one person.",
+  "url": "https://www.freelancer.com/projects/website-management/Growth-Leader-Full-Stack-Developer",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796310124.999161,
   "ts": 1796308586,
   "hits": [
@@ -300,7 +330,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796311922.7549927
  },
  {
   "found": 1796286726.1178746,
@@ -3225,7 +3256,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796288526.4173973
+  "checked": 1796311922.7549927
  },
  {
   "found": 1795791502,
