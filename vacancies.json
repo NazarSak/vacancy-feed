@@ -1,5 +1,93 @@
 [
  {
+  "found": 1796401923.723497,
+  "ts": 1796401217,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Co-Partnership YEEP",
+  "pos": "SEO Co-Partnership YEEP",
+  "url": "https://djinni.co/jobs/856021-seo-co-partnership-yeep/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Boosta",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 1 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796401923.723497,
+  "ts": 1796400915,
+  "hits": [
+   "seo"
+  ],
+  "title": "Junior ASO Specialist (Only SEO Experience)",
+  "pos": "Junior ASO Specialist (Only SEO Experience)",
+  "url": "https://djinni.co/jobs/854654-junior-aso-specialist-only-seo-experience/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni Marketing",
+  "location": "",
+  "company": "Leadsdoit",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "не SEO-профіль: aso",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796401923.723497,
+  "ts": 1796400366,
+  "hits": [
+   "content specialist",
+   "content strategist"
+  ],
+  "title": "Instagram Content Strategist & Video Editor for Real Estate — Audience Growth and Lead Generation",
+  "pos": "Instagram Content Strategist & Video Editor for Real Estate — Audience Growth and Lead Generation",
+  "url": "https://www.freelancer.com/projects/social-media-management/Instagram-Lead-Gen-Content-Specialist",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "15–25 CAD за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796398341.1960201,
   "ts": 1796397826,
   "hits": [
@@ -686,7 +774,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796401923.7239408
  },
  {
   "found": 1796376726.3043807,
@@ -4576,7 +4665,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796378523.8567278
+  "checked": 1796401923.7239408
  },
  {
   "found": 1795923019,
