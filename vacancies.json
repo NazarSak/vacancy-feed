@@ -477,7 +477,8 @@
     "url": "https://jobs.dou.ua/companies/hrstaff/vacancies/381982/?utm_source=jobsrss"
    }
   ],
-  "applied": false
+  "applied": false,
+  "checked": 1796410928.2079248
  },
  {
   "found": 1796387526.9389844,
@@ -506,7 +507,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796410928.2079248
  },
  {
   "found": 1796387526.9389844,
@@ -1198,7 +1200,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796387526.9394293
+  "checked": 1796410928.2079248
  },
  {
   "found": 1796362322.328706,
