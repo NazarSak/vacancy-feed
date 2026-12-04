@@ -1,5 +1,98 @@
 [
  {
+  "found": 1796387526.9389844,
+  "ts": 1796386536,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO-спеціаліст #1 telegram застосунку (Google / Telegram / AI-пошук) в Romaniuk Consulting, $1500–2000, Київ, за кордоном, віддалено",
+  "pos": "SEO-спеціаліст #1 telegram застосунку (Google / Telegram / AI-пошук)",
+  "url": "https://jobs.dou.ua/companies/hrstaff/vacancies/381982/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Romaniuk Consulting",
+  "salary": "$1500–2000",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/hrstaff/vacancies/381982/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
+  "found": 1796387526.9389844,
+  "ts": 1796386140.0,
+  "hits": [
+   "seo"
+  ],
+  "title": "Middle / Senior SEO | iGaming",
+  "pos": "Middle / Senior SEO | iGaming",
+  "url": "https://t.me/partnerkin_job/4029",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "TG: Партнеркин (iGaming)",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796387526.9389844,
+  "ts": 1796385843,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Natural Indian Beauty Content Writer",
+  "pos": "Natural Indian Beauty Content Writer",
+  "url": "https://www.freelancer.com/projects/article-writing/Natural-Indian-Beauty-Content-Writer",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "100–400 INR за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796385720.195097,
   "ts": 1796385178,
   "hits": [
@@ -656,7 +749,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796387526.9394293
  },
  {
   "found": 1796362322.328706,
