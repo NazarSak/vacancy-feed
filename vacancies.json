@@ -84,7 +84,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1796428951.0553582
  },
  {
   "found": 1796401923.723497,
@@ -628,7 +629,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796407323.4299936
+  "checked": 1796428951.0553582
  },
  {
   "found": 1796383925.5149646,
@@ -2926,7 +2927,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1796407323.4299936
+  "checked": 1796428951.0553582
  },
  {
   "found": 1796221926.0140574,
@@ -3236,7 +3237,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796407323.4299936
+  "checked": 1796428951.0553582
  },
  {
   "found": 1796203684,
@@ -3333,7 +3334,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796407323.4299936
+  "checked": 1796428951.0553582
  },
  {
   "found": 1796200023,
@@ -4903,10 +4904,11 @@
   "employment": "full-time",
   "lang": "UA/RU",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [],
   "applied": true,
-  "checked": 1796407323.4299936
+  "checked": 1796428951.0553582,
+  "closed": true
  },
  {
   "found": 1795787012,
@@ -4936,7 +4938,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796407323.4299936
+  "checked": 1796428951.0553582
  },
  {
   "found": 1795785155,
