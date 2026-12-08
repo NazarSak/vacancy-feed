@@ -1,5 +1,66 @@
 [
  {
+  "found": 1796718720.2133355,
+  "ts": 1796717691,
+  "hits": [
+   "seo",
+   "content writer"
+  ],
+  "title": "NGO Website Content Writer Needed",
+  "pos": "NGO Website Content Writer Needed",
+  "url": "https://www.freelancer.com/projects/seo/NGO-Website-Content-Writer-Needed",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "600–1500 INR",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": true,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1796718720.2133355,
+  "ts": 1796717144,
+  "hits": [
+   "seo",
+   "organic growth"
+  ],
+  "title": "SEO Expert for Website Growth",
+  "pos": "SEO Expert for Website Growth",
+  "url": "https://www.freelancer.com/projects/seo-auditing/SEO-Expert-for-Website-Growth",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "1500–12500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796716922.6866877,
   "ts": 1796715899,
   "hits": [
@@ -5072,7 +5133,7 @@
    }
   ],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796211119,
@@ -5447,7 +5508,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796174432,
@@ -5510,7 +5571,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796166420,
@@ -5628,7 +5689,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796143211,
@@ -5806,7 +5867,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796131405,
@@ -5991,7 +6052,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796122990,
@@ -6053,7 +6114,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162
  },
  {
   "found": 1796119289,
@@ -6140,10 +6201,11 @@
   "employment": "full-time",
   "lang": "UA/RU",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [],
   "applied": true,
-  "checked": 1796695332.5335274
+  "checked": 1796718720.2138162,
+  "closed": true
  },
  {
   "found": 1796103817,
