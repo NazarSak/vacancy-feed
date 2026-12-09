@@ -1,5 +1,35 @@
 [
  {
+  "found": 1796846522.028089,
+  "ts": 1796845283,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO (iGaming)",
+  "pos": "SEO (iGaming)",
+  "url": "https://djinni.co/jobs/859056-seo-igaming/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "VRS Entertainment",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: pbn",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1796842930.1001222,
   "ts": 1796841133,
   "hits": [
@@ -1832,7 +1862,7 @@
    }
   ],
   "applied": false,
-  "checked": 1796823131.723177
+  "checked": 1796846522.0287268
  },
  {
   "found": 1796639522.773781,
