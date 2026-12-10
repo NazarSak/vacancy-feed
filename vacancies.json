@@ -1,5 +1,40 @@
 [
  {
+  "found": 1796896925.3441925,
+  "ts": 1796895477,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO TL | Maranello в Boosta, віддалено",
+  "pos": "SEO TL | Maranello",
+  "url": "https://jobs.dou.ua/companies/boosta/vacancies/375021/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Boosta",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: дроп-домен",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/boosta/vacancies/375021/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1796886133.6039133,
   "ts": 1796872236,
   "hits": [
@@ -444,7 +479,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796875324.2080793
+  "checked": 1796896925.344693
  },
  {
   "found": 1796826722.9114287,
@@ -622,7 +657,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796873526.8897293
+  "checked": 1796896925.344693
  },
  {
   "found": 1796803321.5127401,
@@ -712,7 +747,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796873526.8897293
+  "checked": 1796896925.344693
  },
  {
   "found": 1796794317.6624048,
@@ -1980,7 +2015,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796873526.8897293
+  "checked": 1796896925.344693
  },
  {
   "found": 1796644924.9416144,
@@ -2010,7 +2045,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796873526.8897293
+  "checked": 1796896925.344693
  },
  {
   "found": 1796644924.9416144,
@@ -3872,7 +3907,7 @@
    }
   ],
   "applied": false,
-  "checked": 1796873526.8897293
+  "checked": 1796896925.344693
  },
  {
   "found": 1796387526.9389844,
@@ -3902,7 +3937,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1796873526.8897293
+  "checked": 1796896925.344693
  },
  {
   "found": 1796387526.9389844,
