@@ -1,5 +1,64 @@
 [
  {
+  "found": 1797004931.7234128,
+  "ts": 1797004687,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO-спеціаліст",
+  "pos": "SEO-спеціаліст",
+  "url": "https://djinni.co/jobs/862210-seo-spetsialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "ISpro",
+  "salary": "",
+  "format": "",
+  "exp": "від 1 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797004931.7234128,
+  "ts": 1797003982,
+  "hits": [
+   "seo"
+  ],
+  "title": "Протестировать сервис SEO и GEO аудита сайтов - 30 минут, - 400 грн (1-й) - 700UAH",
+  "pos": "Протестировать сервис SEO и GEO аудита сайтов - 30 минут, - 400 грн (1-й) - 700UAH",
+  "url": "https://freelancehunt.com/project/protestirovat-servis-seo-geo-audita/1669106.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797001332.2988992,
   "ts": 1796999919,
   "hits": [
@@ -2799,7 +2858,7 @@
    }
   ],
   "applied": false,
-  "checked": 1796983327.8701568
+  "checked": 1797004931.7239094
  },
  {
   "found": 1796639522.773781,
