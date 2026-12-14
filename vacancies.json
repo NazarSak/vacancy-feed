@@ -1,5 +1,66 @@
 [
  {
+  "found": 1797251523.549481,
+  "ts": 1797251292,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Team Lead",
+  "pos": "SEO Team Lead",
+  "url": "https://djinni.co/jobs/847178-seo-team-lead/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Kraken Leads",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "B2",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [],
+  "applied": true
+ },
+ {
+  "found": 1797251523.549481,
+  "ts": 1797250837,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "копірайтер*"
+  ],
+  "title": "SEO-спеціаліст (контентні інфопроєкти)",
+  "pos": "SEO-спеціаліст (контентні інфопроєкти)",
+  "url": "https://djinni.co/jobs/862363-seo-spetsialist-kontentni-infoproiekti/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Rank Explore",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: expired domain",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797247923.338563,
   "ts": 1797247572,
   "hits": [
@@ -2423,7 +2484,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796907726.5882304,
@@ -3889,7 +3950,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796718720.2133355,
@@ -5972,7 +6033,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796401923.723497,
@@ -6002,7 +6063,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796401923.723497,
@@ -6516,7 +6577,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796383925.5149646,
@@ -6754,7 +6815,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796376726.3043807,
@@ -7839,7 +7900,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796286726.1178746,
@@ -8815,7 +8876,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797228121.3372264
+  "checked": 1797251523.5501146
  },
  {
   "found": 1796221926.0140574,
