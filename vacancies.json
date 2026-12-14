@@ -1,5 +1,37 @@
 [
  {
+  "found": 1797253323.686769,
+  "ts": 1797251772,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "копірайтер*"
+  ],
+  "title": "SEO Specialist",
+  "pos": "SEO Specialist",
+  "url": "https://djinni.co/jobs/862372-seo-specialist/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Rank Explore",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: expired domain",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797251523.549481,
   "ts": 1797251292,
   "hits": [
@@ -1916,7 +1948,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1797004931.7234128,
@@ -4748,7 +4780,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1796639522.773781,
@@ -9186,7 +9218,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1796203684,
@@ -9283,7 +9315,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1796200023,
@@ -10619,7 +10651,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1796026842,
@@ -10709,7 +10741,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1795923019,
@@ -10829,7 +10861,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1795791502,
@@ -10890,7 +10922,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797229919.7250526
+  "checked": 1797253323.689488
  },
  {
   "found": 1795785155,
