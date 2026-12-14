@@ -1,5 +1,72 @@
 [
  {
+  "found": 1797255128.6995168,
+  "ts": 1797254091.0,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "Parasite SEO Specialist",
+  "pos": "Parasite SEO Specialist",
+  "url": "https://t.me/seo_jobs/1123",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "TG: SEO Jobs",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "сірі методи: parasite",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797255128.6995168,
+  "ts": 1797253969,
+  "hits": [
+   "seo",
+   "content manager",
+   "copywriter*"
+  ],
+  "title": "Content Manager в Galaktica, $900–1400, Київ, Львів, Одеса, Ларнака (Кіпр), віддалено",
+  "pos": "Content Manager",
+  "url": "https://jobs.dou.ua/companies/galaktica/vacancies/382796/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU Marketing (віддалено)",
+  "location": "",
+  "company": "Galaktica",
+  "salary": "$900–1400",
+  "format": "remote",
+  "exp": "",
+  "english": "B1",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/galaktica/vacancies/382796/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1797253323.686769,
   "ts": 1797251772,
   "hits": [
