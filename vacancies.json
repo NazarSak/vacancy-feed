@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797262332.4086099,
+  "ts": 1797262005,
+  "hits": [
+   "seo"
+  ],
+  "title": "Вьетнамский SEO-контент-райтер – Лицензирование программного обеспечения (Удаленно, фриланс)",
+  "pos": "Вьетнамский SEO-контент-райтер – Лицензирование программного обеспечения (Удаленно, фриланс)",
+  "url": "https://freelancehunt.com/project/vietnamese-seo-content-writer-software/1669455.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797260522.484167,
   "ts": 1797259035,
   "hits": [
@@ -522,7 +551,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": true
+  "applied": true,
+  "checked": 1797262332.4091408
  },
  {
   "found": 1797238920.2095482,
@@ -2260,7 +2290,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797240728.3841236
+  "checked": 1797262332.4091408
  },
  {
   "found": 1796992324.9951186,
@@ -2737,7 +2767,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797240728.3841236
+  "checked": 1797262332.4091408
  },
  {
   "found": 1796896925.3441925,
@@ -6647,7 +6677,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797238920.2101371
+  "checked": 1797262332.4091408
  },
  {
   "found": 1796387526.9389844,
@@ -6677,7 +6707,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797240728.3841236
+  "checked": 1797262332.4091408
  },
  {
   "found": 1796387526.9389844,
@@ -7066,7 +7096,7 @@
   "employment": "",
   "lang": "EN",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [
    {
     "source": "DOU (віддалено)",
@@ -7074,7 +7104,8 @@
    }
   ],
   "applied": false,
-  "checked": 1797240728.3841236
+  "checked": 1797262332.4091408,
+  "closed": true
  },
  {
   "found": 1796376726.3043807,
@@ -9277,7 +9308,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797240728.3841236
+  "checked": 1797262332.4091408
  },
  {
   "found": 1796211119,
@@ -9652,7 +9683,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797240728.3841236
+  "checked": 1797262332.4091408
  },
  {
   "found": 1796174432,
