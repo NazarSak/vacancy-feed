@@ -1,5 +1,64 @@
 [
  {
+  "found": 1797355922.8589132,
+  "ts": 1797355322,
+  "hits": [
+   "seo",
+   "organic growth"
+  ],
+  "title": "Senior SEO Specialist в GR8_TECH, віддалено",
+  "pos": "Senior SEO Specialist",
+  "url": "https://jobs.dou.ua/companies/gr8-tech/vacancies/382979/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "GR8_TECH",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "рівень: senior",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797355922.8589132,
+  "ts": 1797354298,
+  "hits": [
+   "seo"
+  ],
+  "title": "Transport SEO Growth Campaign company that has strong logistics and transport experience background",
+  "pos": "Transport SEO Growth Campaign company that has strong logistics and transport experience background",
+  "url": "https://www.freelancer.com/projects/content-writing/Transport-SEO-Growth-Campaign-company",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "200–35000 USD",
+  "format": "hybrid",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797352328.214126,
   "ts": 1797351016,
   "hits": [
@@ -10881,7 +10940,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797332540.2185385
+  "checked": 1797355922.8594193
  },
  {
   "found": 1796166420,
@@ -10999,7 +11058,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797332540.2185385
+  "checked": 1797355922.8594193
  },
  {
   "found": 1796143211,
@@ -11946,66 +12005,5 @@
   "applied": false,
   "checked": 1796652133.95227,
   "closed": true
- },
- {
-  "found": 1796028098,
-  "ts": 1796028098,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Specialist",
-  "pos": "SEO Specialist",
-  "url": "https://djinni.co/jobs/837138-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Kraken Leads",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "Intermediate",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": true,
-  "checked": 1797346934.169813
- },
- {
-  "found": 1796026842,
-  "ts": 1796026842,
-  "hits": [
-   "seo",
-   "content marketing"
-  ],
-  "title": "TraceAir: Content Marketing Specialist",
-  "pos": "Content Marketing Specialist",
-  "url": "https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "We Work Remotely",
-  "location": "",
-  "company": "TraceAir",
-  "salary": "",
-  "format": "remote",
-  "exp": "4 years of experience",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "досвід: 4 years of experience",
-  "also": [],
-  "applied": false
  }
 ]
