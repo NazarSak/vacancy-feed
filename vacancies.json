@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797341516.3418655,
+  "ts": 1797340997,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Service Pages for Google",
+  "pos": "SEO Service Pages for Google",
+  "url": "https://www.freelancer.com/projects/content-development/SEO-Service-Pages-for-Google",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "100–400 INR за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797337924.6493733,
   "ts": 1797335901,
   "hits": [
@@ -11957,36 +11986,5 @@
   "also": [],
   "applied": false,
   "checked": 1797325315.9947634
- },
- {
-  "found": 1795791502,
-  "ts": 1795791502,
-  "hits": [
-   "seo"
-  ],
-  "title": "Middle Cross-brand SEO Specialist",
-  "pos": "Middle Cross-brand SEO Specialist",
-  "url": "https://djinni.co/jobs/846789-middle-cross-brand-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "LegendBro.top",
-  "salary": "$1800–3500",
-  "format": "remote",
-  "exp": "від 1 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "закрита на джерелі",
-  "also": [],
-  "applied": true,
-  "checked": 1796428951.0553582,
-  "closed": true
  }
 ]
