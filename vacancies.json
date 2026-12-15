@@ -1,5 +1,36 @@
 [
  {
+  "found": 1797325315.9943335,
+  "ts": 1797322170,
+  "hits": [
+   "seo",
+   "content strategist"
+  ],
+  "title": "LinkedIn Employer Brand Content Strategist",
+  "pos": "LinkedIn Employer Brand Content Strategist",
+  "url": "https://www.freelancer.com/projects/content-strategy/LinkedIn-Employer-Brand-Content",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "37500–75000 INR",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797321730.5190423,
   "ts": 1797320877,
   "hits": [
@@ -2737,7 +2768,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1797004931.7234128,
@@ -5569,7 +5600,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1796639522.773781,
@@ -10009,7 +10040,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1796203684,
@@ -10103,10 +10134,11 @@
   "employment": "full-time",
   "lang": "EN",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634,
+  "closed": true
  },
  {
   "found": 1796200023,
@@ -11442,7 +11474,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1796026842,
@@ -11532,7 +11564,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1795923019,
@@ -11652,7 +11684,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1795791502,
@@ -11713,7 +11745,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797300127.8104866
+  "checked": 1797325315.9947634
  },
  {
   "found": 1795785155,
