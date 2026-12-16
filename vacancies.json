@@ -1,5 +1,35 @@
 [
  {
+  "found": 1797408128.435855,
+  "ts": 1797406344,
+  "hits": [
+   "seo",
+   "organic growth"
+  ],
+  "title": "SEO & AEO Growth for Assignments",
+  "pos": "SEO & AEO Growth for Assignments",
+  "url": "https://www.freelancer.com/projects/ab-testing/SEO-AEO-Growth-for-Assignments",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "12500–37500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797406325.4049776,
   "ts": 1797405137,
   "hits": [
@@ -1746,7 +1776,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797384712.3793416
+  "checked": 1797408128.436328
  },
  {
   "found": 1797246132.2128448,
@@ -1779,7 +1809,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797384712.3793416
+  "checked": 1797408128.436328
  },
  {
   "found": 1797246132.2128448,
@@ -1811,7 +1841,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797384712.3793416
+  "checked": 1797408128.436328
  },
  {
   "found": 1797246132.2128448,
@@ -1878,7 +1908,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797384712.3793416
+  "checked": 1797408128.436328
  },
  {
   "found": 1797242526.8287897,
@@ -11974,35 +12004,6 @@
   "lang": "UA/RU",
   "kind": "job",
   "skip": "формат: не вказано remote",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796050116,
-  "ts": 1796050116,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Specialist",
-  "pos": "SEO Specialist",
-  "url": "https://djinni.co/jobs/860433-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Devox Software",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 5 р.",
-  "english": "",
-  "test": true,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "досвід: від 5 р.",
   "also": [],
   "applied": false
  }
