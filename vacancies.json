@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797413529.5353475,
+  "ts": 1797412640.0,
+  "hits": [
+   "seo"
+  ],
+  "title": "Привіт! Хто шукає клієнтів під сайти, дизайн, таргет, SMM, SEO чи автоматизацію — ми зробили бота ЄКлієнт, який монітори",
+  "pos": "Привіт! Хто шукає клієнтів під сайти, дизайн, таргет, SMM, SEO чи автоматизацію — ми зробили бота ЄКлієнт, який монітори",
+  "url": "https://t.me/smmbunker/498393",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Чат: SMM-укриття",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "не SEO-профіль: smm",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797411719.3564675,
   "ts": 1797411131,
   "hits": [
@@ -558,7 +587,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797390125.3215256
+  "checked": 1797413529.5359318
  },
  {
   "found": 1797345130.541782,
@@ -591,7 +620,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797391929.129835
+  "checked": 1797413529.5359318
  },
  {
   "found": 1797341516.3418655,
@@ -3310,7 +3339,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797390125.3215256
+  "checked": 1797413529.5359318
  },
  {
   "found": 1797060727.7921402,
@@ -3667,7 +3696,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797413529.5359318
  },
  {
   "found": 1797004931.7234128,
@@ -4575,7 +4604,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797390125.3215256
+  "checked": 1797413529.5359318
  },
  {
   "found": 1796848336.9322085,
@@ -9410,7 +9439,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797390125.3215256
+  "checked": 1797413529.5359318
  },
  {
   "found": 1796304730.0241168,
@@ -10746,7 +10775,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797390125.3215256
+  "checked": 1797413529.5359318
  },
  {
   "found": 1796213108.0,
@@ -11822,7 +11851,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797390125.3215256
+  "checked": 1797413529.5359318
  },
  {
   "found": 1796119289,
@@ -11970,35 +11999,6 @@
   "lang": "EN",
   "kind": "job",
   "skip": "локація: тільки USA",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796056966,
-  "ts": 1796056966,
-  "hits": [
-   "seo"
-  ],
-  "title": "Middle SEO Specialist",
-  "pos": "Middle SEO Specialist",
-  "url": "https://djinni.co/jobs/839644-middle-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "NGM",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
   "also": [],
   "applied": false
  }
