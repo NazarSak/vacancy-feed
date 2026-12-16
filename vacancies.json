@@ -1,5 +1,38 @@
 [
  {
+  "found": 1797435130.5415485,
+  "ts": 1797434690,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "content manager",
+   "контент-менеджер*"
+  ],
+  "title": "SEO Content Manager в Universe, Київ",
+  "pos": "SEO Content Manager",
+  "url": "https://jobs.dou.ua/companies/universe/vacancies/383082/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Universe",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "Advanced",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "формат: не вказано remote",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797433332.6157331,
   "ts": 1797431556,
   "hits": [
@@ -798,7 +831,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1797345130.541782,
@@ -831,7 +864,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1797341516.3418655,
@@ -3550,7 +3583,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1797060727.7921402,
@@ -3907,7 +3940,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1797004931.7234128,
@@ -4815,7 +4848,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1796848336.9322085,
@@ -9650,7 +9683,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1796304730.0241168,
@@ -10986,7 +11019,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797413529.5359318
+  "checked": 1797435130.5420604
  },
  {
   "found": 1796213108.0,
@@ -11969,37 +12002,5 @@
    }
   ],
   "applied": false
- },
- {
-  "found": 1796123000,
-  "ts": 1796123000,
-  "hits": [
-   "seo",
-   "копірайтер*"
-  ],
-  "title": "SEO Specialist (Middle) — US Home Services",
-  "pos": "SEO Specialist (Middle) — US Home Services",
-  "url": "https://djinni.co/jobs/818314-seo-specialist-middle-us-home-services/",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Loona Agency",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "B2",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1797429731.9658823
  }
 ]
