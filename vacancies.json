@@ -1,5 +1,42 @@
 [
  {
+  "found": 1797415327.4997663,
+  "ts": 1797413694,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "копірайтер*"
+  ],
+  "title": "Middle SEO-specialist в Panem Digital Agency, Львів, віддалено",
+  "pos": "Middle SEO-specialist",
+  "url": "https://jobs.dou.ua/companies/digital-agency-panem/vacancies/239966/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Panem Digital Agency",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "Intermediate",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/digital-agency-panem/vacancies/239966/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1797413529.5353475,
   "ts": 1797412640.0,
   "hits": [
@@ -4264,7 +4301,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796907726.5882304,
@@ -5730,7 +5767,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796718720.2133355,
@@ -6528,7 +6565,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797393721.9759493
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796639522.773781,
@@ -7813,7 +7850,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796401923.723497,
@@ -7843,7 +7880,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796401923.723497,
@@ -8358,7 +8395,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796383925.5149646,
@@ -8596,7 +8633,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797391929.129835
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796376726.3043807,
@@ -9682,7 +9719,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797393721.9759493
+  "checked": 1797415327.5005672
  },
  {
   "found": 1796286726.1178746,
@@ -11970,35 +12007,6 @@
   "lang": "EN",
   "kind": "job",
   "skip": "рівень: head",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796093758,
-  "ts": 1796093758,
-  "hits": [
-   "seo"
-  ],
-  "title": "Manager, SEO",
-  "pos": "Manager, SEO",
-  "url": "https://jobicy.com/jobs/158192-manager-seo",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Jobicy SEO",
-  "location": "USA",
-  "company": "",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "локація: тільки USA",
   "also": [],
   "applied": false
  }
