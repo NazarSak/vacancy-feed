@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797429731.9654224,
+  "ts": 1797428417,
+  "hits": [
+   "seo"
+  ],
+  "title": "Редактор SEO-контенту (iGaming)",
+  "pos": "Редактор SEO-контенту (iGaming)",
+  "url": "https://djinni.co/jobs/862770-redaktor-seo-kontentu-igaming/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "HiringBand",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 1 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": true
+ },
+ {
   "found": 1797418929.2200563,
   "ts": 1797418100,
   "hits": [
@@ -753,7 +782,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1797337924.6493733,
@@ -812,7 +841,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1797334335.5871398,
@@ -842,7 +871,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1797332540.2179334,
@@ -1496,7 +1525,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1797269523.3674185,
@@ -2759,7 +2788,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1797175925.5914338,
@@ -3435,7 +3464,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1797055327.3677764,
@@ -11670,7 +11699,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1796131405,
@@ -11855,7 +11884,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797406325.4053545
+  "checked": 1797429731.9658823
  },
  {
   "found": 1796122990,
@@ -11978,36 +12007,5 @@
   "skip": "не SEO-профіль: smm",
   "also": [],
   "applied": false
- },
- {
-  "found": 1796110701,
-  "ts": 1796110701,
-  "hits": [
-   "seo"
-  ],
-  "title": "Junior SEO specialist",
-  "pos": "Junior SEO specialist",
-  "url": "https://djinni.co/jobs/847239-junior-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Bigfish Partners",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 6 міс.",
-  "english": "",
-  "test": true,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "закрита на джерелі",
-  "also": [],
-  "applied": true,
-  "checked": 1796718720.2138162,
-  "closed": true
  }
 ]
