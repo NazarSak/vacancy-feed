@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797384712.379078,
+  "ts": 1797382987,
+  "hits": [
+   "seo"
+  ],
+  "title": "Editorial Backlinks for a B2B SEO and AI Search Agency (No PBNs or Link Swaps)",
+  "pos": "Editorial Backlinks for a B2B SEO and AI Search Agency (No PBNs or Link Swaps)",
+  "url": "https://www.freelancer.com/projects/b2b-marketing/Editorial-Backlinks-for-SEO-Search",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "750–1500 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797375720.6455107,
   "ts": 1797375098,
   "hits": [
@@ -1572,7 +1601,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797361326.8453863
+  "checked": 1797384712.3793416
  },
  {
   "found": 1797246132.2128448,
@@ -1605,7 +1634,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797361326.8453863
+  "checked": 1797384712.3793416
  },
  {
   "found": 1797246132.2128448,
@@ -1637,7 +1666,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797361326.8453863
+  "checked": 1797384712.3793416
  },
  {
   "found": 1797246132.2128448,
@@ -1704,7 +1733,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797361326.8453863
+  "checked": 1797384712.3793416
  },
  {
   "found": 1797242526.8287897,
@@ -11983,36 +12012,5 @@
   "skip": "рівень: senior",
   "also": [],
   "applied": true
- },
- {
-  "found": 1796031977,
-  "ts": 1796031977,
-  "hits": [
-   "seo",
-   "copywriter*"
-  ],
-  "title": "Strong Middle / Senior SEO Specialist",
-  "pos": "Strong Middle / Senior SEO Specialist",
-  "url": "https://djinni.co/jobs/721914-strong-middle-senior-seo-specialist/",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Qroduct",
-  "salary": "$1600–2500",
-  "format": "remote",
-  "exp": "від 4 р.",
-  "english": "B1",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
-  "also": [],
-  "applied": false
  }
 ]
