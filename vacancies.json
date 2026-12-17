@@ -1,5 +1,63 @@
 [
  {
+  "found": 1797510725.6903944,
+  "ts": 1797509896,
+  "hits": [
+   "seo"
+  ],
+  "title": "Local WordPress SEO & Google Maps",
+  "pos": "Local WordPress SEO & Google Maps",
+  "url": "https://www.freelancer.com/projects/content-writing/Local-WordPress-SEO-Google-Maps",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "30–250 AUD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797510725.6903944,
+  "ts": 1797509318,
+  "hits": [
+   "seo"
+  ],
+  "title": "Business SEO Blog Content",
+  "pos": "Business SEO Blog Content",
+  "url": "https://www.freelancer.com/projects/blog-writing/Business-SEO-Blog-Content",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797507139.6536975,
   "ts": 1797506165,
   "hits": [
@@ -1551,7 +1609,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797328923.0789099,
@@ -2354,7 +2412,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797255128.6995168,
@@ -2422,7 +2480,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797253323.686769,
@@ -2831,7 +2889,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797237122.7146928,
@@ -2867,7 +2925,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797235329.3844142,
@@ -4260,7 +4318,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797010333.5087094,
@@ -4290,7 +4348,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1797008516.1290052,
@@ -5494,7 +5552,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797487333.8705826
+  "checked": 1797510725.690777
  },
  {
   "found": 1796826722.9114287,
@@ -11924,69 +11982,6 @@
   "test": false,
   "portfolio": true,
   "cases": true,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1797490977.1617951
- },
- {
-  "found": 1796174432,
-  "ts": 1796174432,
-  "hits": [
-   "seo",
-   "content writer",
-   "content marketing"
-  ],
-  "title": "National Fire Protection Association: Senior Manager, Content Marketing",
-  "pos": "Senior Manager, Content Marketing",
-  "url": "https://weworkremotely.com/remote-jobs/national-fire-protection-association-senior-manager-content-marketing",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "We Work Remotely",
-  "location": "",
-  "company": "National Fire Protection Association",
-  "salary": "",
-  "format": "remote",
-  "exp": "At least 3 years",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: senior",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796169890,
-  "ts": 1796169890,
-  "hits": [
-   "seo",
-   "organic growth"
-  ],
-  "title": "SEO & AI Search Specialist for Testomat.io в Testomat.io, віддалено",
-  "pos": "SEO & AI Search Specialist for Testomat.io",
-  "url": "https://jobs.dou.ua/companies/testomatio/vacancies/377336/?utm_source=jobsrss",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "DOU SEO",
-  "location": "",
-  "company": "Testomat.io",
-  "salary": "",
-  "format": "remote",
-  "exp": "3+ years of hands-on SEO experience",
-  "english": "",
-  "test": true,
-  "portfolio": false,
-  "cases": false,
   "employment": "full-time",
   "lang": "EN",
   "kind": "job",
