@@ -1,5 +1,121 @@
 [
  {
+  "found": 1797498501.4797597,
+  "ts": 1797497614,
+  "hits": [
+   "content manager"
+  ],
+  "title": "Content Manager в Chapters, за кордоном, віддалено",
+  "pos": "Content Manager",
+  "url": "https://jobs.dou.ua/companies/chapters/vacancies/380022/?utm_source=jobsrss",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "DOU (віддалено)",
+  "location": "",
+  "company": "Chapters",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "B2",
+  "test": true,
+  "portfolio": true,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797498501.4797597,
+  "ts": 1797497070,
+  "hits": [
+   "seo"
+  ],
+  "title": "Real Estate Website SEO Manager",
+  "pos": "Real Estate Website SEO Manager",
+  "url": "https://www.freelancer.com/projects/website-management/Real-Estate-Website-SEO-Manager",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "1500–12500 INR",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "part-time",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797498501.4797597,
+  "ts": 1797495479,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Technology Blog Writer Needed",
+  "pos": "SEO Technology Blog Writer Needed",
+  "url": "https://www.freelancer.com/projects/cloud-computing/SEO-Technology-Blog-Writer-Needed",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797498501.4797597,
+  "ts": 1797495041,
+  "hits": [
+   "seo"
+  ],
+  "title": "On-Page SEO Website Optimization",
+  "pos": "On-Page SEO Website Optimization",
+  "url": "https://www.freelancer.com/projects/keyword-research/Page-SEO-Website-Optimization",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "600–1500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797485525.9036305,
   "ts": 1797484094,
   "hits": [
@@ -411,7 +527,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797418929.2200563,
@@ -1168,7 +1284,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797337924.6493733,
@@ -1227,7 +1343,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797334335.5871398,
@@ -1257,7 +1373,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797332540.2179334,
@@ -1911,7 +2027,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797269523.3674185,
@@ -3174,7 +3290,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797175925.5914338,
@@ -3850,7 +3966,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797474720.2847502
+  "checked": 1797498501.4805431
  },
  {
   "found": 1797055327.3677764,
@@ -11866,126 +11982,6 @@
   "location": "",
   "company": "",
   "salary": "12500–37500 INR",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796145580,
-  "ts": 1796145580,
-  "hits": [
-   "seo",
-   "organic growth"
-  ],
-  "title": "SEO specialist / Organic Growth Manager",
-  "pos": "SEO specialist / Organic Growth Manager",
-  "url": "https://djinni.co/jobs/860682-seo-specialist-organic-growth-manager/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "HairCheck",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1797490977.1617951
- },
- {
-  "found": 1796143211,
-  "ts": 1796143211,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Specialist (iGaming) в SeoProfy, віддалено",
-  "pos": "SEO Specialist (iGaming)",
-  "url": "https://jobs.dou.ua/companies/seoprofy/vacancies/365998/?utm_source=jobsrss",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "DOU SEO",
-  "location": "",
-  "company": "SeoProfy",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: дроп-домен",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796137513,
-  "ts": 1796137513,
-  "hits": [
-   "seo",
-   "сео",
-   "seo-спеціаліст*"
-  ],
-  "title": "Middle SEO-спеціаліст",
-  "pos": "Middle SEO-спеціаліст",
-  "url": "https://djinni.co/jobs/847323-middle-seo-spetsialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "lotoplay.team",
-  "salary": "",
-  "format": "office",
-  "exp": "від 1 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "формат: офіс",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796136783,
-  "ts": 1796136783,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Health & Lifestyle Content",
-  "pos": "SEO Health & Lifestyle Content",
-  "url": "https://www.freelancer.com/projects/blog-writing/SEO-Health-Lifestyle-Content",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "25–50 USD за годину",
   "format": "",
   "exp": "",
   "english": "",
