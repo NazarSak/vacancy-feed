@@ -1,5 +1,63 @@
 [
  {
+  "found": 1797514330.429269,
+  "ts": 1797514117,
+  "hits": [
+   "seo"
+  ],
+  "title": "White-Hat SEO Outreach Specialist – 5–6 Niche Travel Backlinks/Month",
+  "pos": "White-Hat SEO Outreach Specialist – 5–6 Niche Travel Backlinks/Month",
+  "url": "https://www.freelancer.com/projects/digital-marketing/White-Hat-SEO-Outreach-Specialist",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "600–1500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "аутріч / лінкбілдинг: outreach",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797514330.429269,
+  "ts": 1797513859,
+  "hits": [
+   "seo"
+  ],
+  "title": "Junior GEO / SEO Specialist (AI Search Visibility)",
+  "pos": "Junior GEO / SEO Specialist (AI Search Visibility)",
+  "url": "https://djinni.co/jobs/862910-junior-geo-seo-specialist-ai-search-visibilit/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "CGS-team",
+  "salary": "$400–600",
+  "format": "remote",
+  "exp": "від 6 міс.",
+  "english": "B2",
+  "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797510725.6903944,
   "ts": 1797509896,
   "hits": [
@@ -9011,7 +9069,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797490977.1617951
+  "checked": 1797514330.429999
  },
  {
   "found": 1796387526.9389844,
@@ -11612,7 +11670,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797490977.1617951
+  "checked": 1797514330.429999
  },
  {
   "found": 1796211119,
@@ -11926,68 +11984,5 @@
   "skip": "",
   "also": [],
   "applied": false
- },
- {
-  "found": 1796181294,
-  "ts": 1796181294,
-  "hits": [
-   "seo"
-  ],
-  "title": "Technical SEO, ON-PAGE SEO & Landing Page Expert - www.immeksoftech.com",
-  "pos": "Technical SEO, ON-PAGE SEO & Landing Page Expert - www.immeksoftech.com",
-  "url": "https://www.freelancer.com/projects/seo/Technical-SEO-PAGE-SEO-Landing",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "12500–37500 INR",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796179249,
-  "ts": 1796179249,
-  "hits": [
-   "seo",
-   "search engine optimization",
-   "content marketing",
-   "content marketer"
-  ],
-  "title": "Plan Left: Digital Content Marketer",
-  "pos": "Digital Content Marketer",
-  "url": "https://weworkremotely.com/remote-jobs/plan-left-digital-content-marketer",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "We Work Remotely",
-  "location": "",
-  "company": "Plan Left",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1797490977.1617951
  }
 ]
