@@ -1,5 +1,36 @@
 [
  {
+  "found": 1797609734.037124,
+  "ts": 1797609026,
+  "hits": [
+   "seo",
+   "копірайтер*"
+  ],
+  "title": "Head of SEO",
+  "pos": "Head of SEO",
+  "url": "https://djinni.co/jobs/863089-head-of-seo/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Growth Kitchen",
+  "salary": "$2000–3000",
+  "format": "hybrid",
+  "exp": "від 4 р.",
+  "english": "B2",
+  "test": true,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "рівень: head",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797606135.5317762,
   "ts": 1797606007,
   "hits": [
@@ -640,7 +671,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797498501.4797597,
@@ -1141,7 +1172,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797418929.2200563,
@@ -1898,7 +1929,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797337924.6493733,
@@ -1957,7 +1988,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797334335.5871398,
@@ -1987,7 +2018,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797332540.2179334,
@@ -2641,7 +2672,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797269523.3674185,
@@ -3905,7 +3936,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797175925.5914338,
@@ -4581,7 +4612,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797588132.708804
+  "checked": 1797609734.0375824
  },
  {
   "found": 1797055327.3677764,
@@ -11927,35 +11958,6 @@
   "cases": false,
   "employment": "",
   "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796218324.409846,
-  "ts": 1796217337,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO и GOOGLE продвижение интернет-магазина - 1000UAH",
-  "pos": "SEO и GOOGLE продвижение интернет-магазина - 1000UAH",
-  "url": "https://freelancehunt.com/project/seo-ta-google-prosuvannya-internet-magazinu/1667733.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancehunt",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
   "also": [],
