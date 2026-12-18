@@ -1,5 +1,37 @@
 [
  {
+  "found": 1797633127.491456,
+  "ts": 1797632574,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "копірайтер*"
+  ],
+  "title": "SEO Specialist (YMYL-ніші)",
+  "pos": "SEO Specialist (YMYL-ніші)",
+  "url": "https://djinni.co/jobs/863107-seo-specialist-ymyl-nishi/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "VRS Entertainment",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 1 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797622335.981381,
   "ts": 1797621465,
   "hits": [
@@ -700,7 +732,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797498501.4797597,
@@ -1201,7 +1233,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797418929.2200563,
@@ -1958,7 +1990,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797337924.6493733,
@@ -2017,7 +2049,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797334335.5871398,
@@ -2047,7 +2079,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797332540.2179334,
@@ -2701,7 +2733,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797269523.3674185,
@@ -3965,7 +3997,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797175925.5914338,
@@ -4641,7 +4673,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797609734.0375824
+  "checked": 1797633127.49175
  },
  {
   "found": 1797055327.3677764,
@@ -11933,34 +11965,5 @@
   "also": [],
   "applied": true,
   "checked": 1797625931.5079837
- },
- {
-  "found": 1796221926.0140574,
-  "ts": 1796221035,
-  "hits": [
-   "copywriter*"
-  ],
-  "title": "Creative Director / Designer-Copywriter, Higher Education (Contingent on Award, Teaming/Freelance)",
-  "pos": "Creative Director / Designer-Copywriter, Higher Education (Contingent on Award, Teaming/Freelance)",
-  "url": "https://www.freelancer.com/projects/creative-design/Creative-Director-Designer-Copywriter",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "40–85 USD за годину",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": true,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
  }
 ]
