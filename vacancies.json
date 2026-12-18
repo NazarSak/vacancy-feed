@@ -1,5 +1,63 @@
 [
  {
+  "found": 1797604334.4139745,
+  "ts": 1797604223,
+  "hits": [
+   "seo"
+  ],
+  "title": "Three SEO-Safe Landing Pages (AI Design Expert)",
+  "pos": "Three SEO-Safe Landing Pages (AI Design Expert)",
+  "url": "https://www.freelancer.com/projects/copywriting/Three-SEO-Safe-Landing-Pages",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "30–250 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797604334.4139745,
+  "ts": 1797602680,
+  "hits": [
+   "seo"
+  ],
+  "title": "Local Google SEO for Services",
+  "pos": "Local Google SEO for Services",
+  "url": "https://www.freelancer.com/projects/keyword-research/Local-Google-SEO-for-Services",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "30–250 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797600736.695564,
   "ts": 1797600363,
   "hits": [
@@ -378,7 +436,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797582733.2153473
+  "checked": 1797604334.414492
  },
  {
   "found": 1797510725.6903944,
@@ -3233,10 +3291,11 @@
   "employment": "full-time",
   "lang": "UA/RU",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [],
   "applied": true,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492,
+  "closed": true
  },
  {
   "found": 1797238920.2095482,
@@ -4700,7 +4759,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492
  },
  {
   "found": 1797010333.5087094,
@@ -4730,7 +4789,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492
  },
  {
   "found": 1797008516.1290052,
@@ -4974,7 +5033,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492
  },
  {
   "found": 1796992324.9951186,
@@ -5451,7 +5510,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492
  },
  {
   "found": 1796896925.3441925,
@@ -5934,7 +5993,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492
  },
  {
   "found": 1796826722.9114287,
@@ -6112,7 +6171,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797580934.9804728
+  "checked": 1797604334.414492
  },
  {
   "found": 1796803321.5127401,
@@ -11901,63 +11960,5 @@
   "also": [],
   "applied": false,
   "checked": 1797595324.2534637
- },
- {
-  "found": 1796213108.0,
-  "ts": 1796213108.0,
-  "hits": [
-   "seo"
-  ],
-  "title": "Head of SEO / Руководитель SEO-направления",
-  "pos": "Head of SEO / Руководитель SEO-направления",
-  "url": "https://t.me/partnerkin_job/4021",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "TG: Партнеркин (iGaming)",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "рівень: head",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796212181,
-  "ts": 1796212181,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Specialist (iGaming)",
-  "pos": "SEO Specialist (iGaming)",
-  "url": "https://djinni.co/jobs/860768-seo-specialist-igaming/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Milionyx",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
-  "also": [],
-  "applied": false
  }
 ]
