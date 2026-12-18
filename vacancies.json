@@ -1,5 +1,63 @@
 [
  {
+  "found": 1797582733.2149951,
+  "ts": 1797582378,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO-специалист для продвижения монобрендового интернет-магазина",
+  "pos": "SEO-специалист для продвижения монобрендового интернет-магазина",
+  "url": "https://freelancehunt.com/project/seo-spetsialist-dlya-prosuvannya-monobrendovogo-internet-magazinu/1670049.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797582733.2149951,
+  "ts": 1797581081,
+  "hits": [
+   "organic growth"
+  ],
+  "title": "Need organic growth for my music YouTube channel",
+  "pos": "Need organic growth for my music YouTube channel",
+  "url": "https://www.freelancer.com/projects/social-media-marketing/Need-organic-growth-for-music",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "600–1500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797575535.238144,
   "ts": 1797575043,
   "hits": [
@@ -175,7 +233,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797559328.0676413
+  "checked": 1797582733.2153473
  },
  {
   "found": 1797510725.6903944,
@@ -5999,7 +6057,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797559328.0676413
+  "checked": 1797582733.2153473
  },
  {
   "found": 1796794317.6624048,
@@ -7267,7 +7325,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797559328.0676413
+  "checked": 1797582733.2153473
  },
  {
   "found": 1796644924.9416144,
@@ -7297,7 +7355,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797559328.0676413
+  "checked": 1797582733.2153473
  },
  {
   "found": 1796644924.9416144,
@@ -9190,7 +9248,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797559328.0676413
+  "checked": 1797582733.2153473
  },
  {
   "found": 1796387526.9389844,
@@ -11791,7 +11849,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797559328.0676413
+  "checked": 1797582733.2153473
  },
  {
   "found": 1796211119,
@@ -11929,65 +11987,5 @@
    }
   ],
   "applied": false
- },
- {
-  "found": 1796201318,
-  "ts": 1796201318,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Recovery and Domain Viability Audit",
-  "pos": "SEO Recovery and Domain Viability Audit",
-  "url": "https://www.freelancer.com/projects/seo-auditing/SEO-Recovery-Domain-Viability-Audit",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "30–250 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796200684,
-  "ts": 1796200684,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Specialist",
-  "pos": "SEO Specialist",
-  "url": "https://djinni.co/jobs/860723-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Quark Affiliates",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 3 р.",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "закрита на джерелі",
-  "also": [],
-  "applied": false,
-  "checked": 1797325315.9947634,
-  "closed": true
  }
 ]
