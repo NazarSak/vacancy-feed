@@ -1,5 +1,64 @@
 [
  {
+  "found": 1797777134.0930767,
+  "ts": 1797775788,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Link Building Campaign",
+  "pos": "SEO Link Building Campaign",
+  "url": "https://www.freelancer.com/projects/digital-marketing/SEO-Link-Building-Campaign",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "12500–37500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "аутріч / лінкбілдинг: link building",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797777134.0930767,
+  "ts": 1797775354,
+  "hits": [
+   "seo",
+   "search engine optimization"
+  ],
+  "title": "SEO EXPERT / MENTOR WANTED — A–Z COMPLETE SEO MASTERY -- 3",
+  "pos": "SEO EXPERT / MENTOR WANTED — A–Z COMPLETE SEO MASTERY -- 3",
+  "url": "https://www.freelancer.com/projects/internet-marketing/SEO-EXPERT-MENTOR-WANTED-COMPLETE-40876360",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "5000–10000 USD",
+  "format": "",
+  "exp": "",
+  "english": "advanced",
+  "test": false,
+  "portfolio": true,
+  "cases": true,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "сірі методи: parasite",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797775321.9600697,
   "ts": 1797773673,
   "hits": [
@@ -1669,7 +1728,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1797438728.8606308,
@@ -5347,7 +5406,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1797060727.7921402,
@@ -5705,7 +5764,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1797004931.7234128,
@@ -6273,7 +6332,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1796907726.5882304,
@@ -7740,7 +7799,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1796718720.2133355,
@@ -8539,7 +8598,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1796639522.773781,
@@ -9824,7 +9883,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1796401923.723497,
@@ -11450,7 +11509,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797753723.152894
+  "checked": 1797777134.093628
  },
  {
   "found": 1796304730.0241168,
@@ -11897,64 +11956,6 @@
   "cases": false,
   "employment": "",
   "lang": "UA/RU",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796274129.5942478,
-  "ts": 1796273895,
-  "hits": [
-   "seo"
-  ],
-  "title": "Off-Page SEO Specialist",
-  "pos": "Off-Page SEO Specialist",
-  "url": "https://www.freelancer.com/projects/content-writing/Off-Page-SEO-Specialist",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
-  "format": "remote",
-  "exp": "3 years of hands-on experience",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "part-time",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796272325.8949552,
-  "ts": 1796271475,
-  "hits": [
-   "seo"
-  ],
-  "title": "LinkedIn & SEO Growth for Fractional Controller -- 2",
-  "pos": "LinkedIn & SEO Growth for Fractional Controller -- 2",
-  "url": "https://www.freelancer.com/projects/linkedin/LinkedIn-SEO-Growth-for-Fractional",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "750–1500 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "part-time",
-  "lang": "EN",
   "kind": "freelance",
   "skip": "",
   "also": [],
