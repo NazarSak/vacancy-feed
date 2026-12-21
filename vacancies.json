@@ -1,5 +1,36 @@
 [
  {
+  "found": 1797890523.2860236,
+  "ts": 1797889207,
+  "hits": [
+   "seo",
+   "content marketing"
+  ],
+  "title": "Algolia: Director, Content Marketing",
+  "pos": "Director, Content Marketing",
+  "url": "https://weworkremotely.com/remote-jobs/algolia-director-content-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "We Work Remotely",
+  "location": "",
+  "company": "Algolia",
+  "salary": "",
+  "format": "hybrid",
+  "exp": "10+ years of experience",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "рівень: director",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797881527.0185735,
   "ts": 1797880137,
   "hits": [
@@ -1990,7 +2021,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797866954.627278
+  "checked": 1797890523.2863917
  },
  {
   "found": 1797521532.5886903,
@@ -2821,7 +2852,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797866954.627278
+  "checked": 1797890523.2863917
  },
  {
   "found": 1797413529.5353475,
@@ -3411,7 +3442,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797866954.627278
+  "checked": 1797890523.2863917
  },
  {
   "found": 1797345130.541782,
@@ -3444,7 +3475,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797866954.627278
+  "checked": 1797890523.2863917
  },
  {
   "found": 1797341516.3418655,
@@ -4687,7 +4718,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797866954.627278
+  "checked": 1797890523.2863917
  },
  {
   "found": 1797246132.2128448,
@@ -7814,7 +7845,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797866868.7964451
+  "checked": 1797890523.2863917
  },
  {
   "found": 1796803321.5127401,
@@ -7904,7 +7935,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797866868.7964451
+  "checked": 1797890523.2863917
  },
  {
   "found": 1796794317.6624048,
@@ -9203,7 +9234,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797866868.7964451
+  "checked": 1797890523.2863917
  },
  {
   "found": 1796644924.9416144,
@@ -11936,35 +11967,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796331727.2383206,
-  "ts": 1796331606,
-  "hits": [
-   "seo"
-  ],
-  "title": "Plan Left: Senior Ads & SEO Manager (Full-Time, Remote)",
-  "pos": "Senior Ads & SEO Manager (Full-Time, Remote)",
-  "url": "https://weworkremotely.com/remote-jobs/plan-left-senior-ads-seo-manager-full-time-remote",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "We Work Remotely",
-  "location": "",
-  "company": "Plan Left",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: senior",
   "also": [],
   "applied": false
  }
