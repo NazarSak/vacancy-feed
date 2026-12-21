@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797872535.8682163,
+  "ts": 1797871036,
+  "hits": [
+   "seo"
+  ],
+  "title": "Перенос сайта GV-KUHNI на WordPress с сохранением SEO и формы расчёта стоимости кухни",
+  "pos": "Перенос сайта GV-KUHNI на WordPress с сохранением SEO и формы расчёта стоимости кухни",
+  "url": "https://freelancehunt.com/project/perenesennya-saytu-gv-kuhni-na-wordpress-zi/1670414.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797868927.403311,
   "ts": 1797868484,
   "hits": [
@@ -341,7 +370,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1797872535.8691406
  },
  {
   "found": 1797849132.0124166,
@@ -370,7 +400,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1797872535.8691406
  },
  {
   "found": 1797849132.0124166,
@@ -2394,7 +2425,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797849132.012837
+  "checked": 1797872535.8691406
  },
  {
   "found": 1797438728.8606308,
@@ -6072,7 +6103,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797849132.012837
+  "checked": 1797872535.8691406
  },
  {
   "found": 1797060727.7921402,
@@ -6430,7 +6461,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797849132.012837
+  "checked": 1797872535.8691406
  },
  {
   "found": 1797004931.7234128,
@@ -6998,7 +7029,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797849132.012837
+  "checked": 1797872535.8691406
  },
  {
   "found": 1796907726.5882304,
@@ -8465,7 +8496,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797849132.012837
+  "checked": 1797872535.8691406
  },
  {
   "found": 1796718720.2133355,
@@ -9264,7 +9295,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797849132.012837
+  "checked": 1797872535.8691406
  },
  {
   "found": 1796639522.773781,
@@ -11933,35 +11964,6 @@
   "lang": "UA/RU",
   "kind": "job",
   "skip": "рівень: head",
-  "also": [],
-  "applied": true
- },
- {
-  "found": 1796322727.3178437,
-  "ts": 1796321983,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO спеціаліст (iGaming)",
-  "pos": "SEO спеціаліст (iGaming)",
-  "url": "https://djinni.co/jobs/822796-seo-spetsialist-igaming/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "HiringBand",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
   "also": [],
   "applied": true
  }
