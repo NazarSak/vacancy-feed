@@ -1,5 +1,65 @@
 [
  {
+  "found": 1797868927.403311,
+  "ts": 1797868484,
+  "hits": [
+   "seo"
+  ],
+  "title": "Linkbuilder / Outreach Specialist для немецкого рынка — Local SEO - 130EUR",
+  "pos": "Linkbuilder / Outreach Specialist для немецкого рынка — Local SEO - 130EUR",
+  "url": "https://freelancehunt.com/project/linkbuilder-outreach-specialist-dlya-nemetskogo/1670406.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "аутріч / лінкбілдинг: outreach",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797868927.403311,
+  "ts": 1797867767,
+  "hits": [
+   "seo",
+   "content writer"
+  ],
+  "title": "Content Writer в Yelk, віддалено",
+  "pos": "Content Writer",
+  "url": "https://jobs.dou.ua/companies/yelk/vacancies/383417/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU (віддалено)",
+  "location": "",
+  "company": "Yelk",
+  "salary": "",
+  "format": "remote",
+  "exp": "3+ years of experience",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": true,
+  "employment": "part-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797863415.7609274,
   "ts": 1797860567,
   "hits": [
@@ -11904,65 +11964,5 @@
   "skip": "сірі методи: pbn",
   "also": [],
   "applied": true
- },
- {
-  "found": 1796317355.3163445,
-  "ts": 1796316654,
-  "hits": [
-   "seo",
-   "search engine optimization"
-  ],
-  "title": "Growth Leader, Full-Stack, and SEO Expert all in one person.",
-  "pos": "Growth Leader, Full-Stack, and SEO Expert all in one person.",
-  "url": "https://www.freelancer.com/projects/full-stack-development/Growth-Leader-Full-Stack-SEO",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "30–250 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796317355.3163445,
-  "ts": 1796315878,
-  "hits": [
-   "content manager",
-   "контент-менеджер*"
-  ],
-  "title": "CRM Content Manager (Email marketing)",
-  "pos": "CRM Content Manager (Email marketing)",
-  "url": "https://djinni.co/jobs/797235-crm-content-manager-email-marketing/",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "Djinni Marketing",
-  "location": "",
-  "company": "King Group",
-  "salary": "",
-  "format": "office",
-  "exp": "від 1 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "формат: офіс",
-  "also": [],
-  "applied": false
  }
 ]
