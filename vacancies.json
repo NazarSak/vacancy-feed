@@ -1,5 +1,63 @@
 [
  {
+  "found": 1797831662.829417,
+  "ts": 1797830981,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO for More Qualified Leads",
+  "pos": "SEO for More Qualified Leads",
+  "url": "https://www.freelancer.com/projects/keyword-research/SEO-for-More-Qualified-Leads",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "1500–12500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797831662.829417,
+  "ts": 1797827490,
+  "hits": [
+   "seo"
+  ],
+  "title": "Off-Page SEO & Link Building Specialist Required – USA (20 Keywords)",
+  "pos": "Off-Page SEO & Link Building Specialist Required – USA (20 Keywords)",
+  "url": "https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Link-Building-40877099",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "1500–12500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "аутріч / лінкбілдинг: link building",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797814945.1025448,
   "ts": 1797814387,
   "hits": [
@@ -1494,7 +1552,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797809521.32776
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797510725.6903944,
@@ -2691,7 +2749,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797807726.626877
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797352328.214126,
@@ -3107,7 +3165,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797807726.626877
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797328923.0789099,
@@ -3910,7 +3968,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1797807726.626877
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797255128.6995168,
@@ -3978,7 +4036,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797807726.626877
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797253323.686769,
@@ -4388,7 +4446,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797807726.626877
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797237122.7146928,
@@ -4424,7 +4482,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797807726.626877
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797235329.3844142,
@@ -5848,7 +5906,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797809521.32776
+  "checked": 1797831662.8299713
  },
  {
   "found": 1797008516.1290052,
@@ -11892,68 +11950,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796288526.4169912,
-  "ts": 1796286823,
-  "hits": [
-   "seo",
-   "seo-спеціаліст*",
-   "копірайтер*"
-  ],
-  "title": "SEO-спеціаліст (middle) — медичні проєкти",
-  "pos": "SEO-спеціаліст (middle) — медичні проєкти",
-  "url": "https://djinni.co/jobs/848129-seo-spetsialist-middle-medichni-proiekti/",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "adStorm Marketing",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": true,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1797807726.626877
- },
- {
-  "found": 1796286726.1178746,
-  "ts": 1796285863,
-  "hits": [
-   "копірайтер*"
-  ],
-  "title": "SMM-копірайтер",
-  "pos": "SMM-копірайтер",
-  "url": "https://djinni.co/jobs/850149-smm-kopiraiter/",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "Djinni Marketing",
-  "location": "",
-  "company": "InProject",
-  "salary": "$900–1100",
-  "format": "remote",
-  "exp": "від 1 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "не SEO-профіль: smm",
   "also": [],
   "applied": false
  }
