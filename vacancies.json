@@ -1,5 +1,39 @@
 [
  {
+  "found": 1797935528.362745,
+  "ts": 1797934562,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Specialist | Part-time в Devox Software, віддалено",
+  "pos": "SEO Specialist | Part-time",
+  "url": "https://jobs.dou.ua/companies/devox-software/vacancies/344659/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Devox Software",
+  "salary": "",
+  "format": "remote",
+  "exp": "4+ years of SEO experience",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "part-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "досвід: 4+ years of SEO experience",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/devox-software/vacancies/344659/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1797933732.6526484,
   "ts": 1797933580,
   "hits": [
@@ -11939,35 +11973,6 @@
   "lang": "UA/RU",
   "kind": "job",
   "skip": "сірі методи: дроп-домен",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796369520.974895,
-  "ts": 1796368571,
-  "hits": [
-   "seo"
-  ],
-  "title": "Experienced SEO specialist to review an SEO platform's reports and do SEO tasks for an online art shop",
-  "pos": "Experienced SEO specialist to review an SEO platform's reports and do SEO tasks for an online art shop",
-  "url": "https://www.freelancer.com/projects/google-analytics/Experienced-SEO-specialist-review-SEO",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "250–750 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
   "also": [],
   "applied": false
  }
