@@ -1,5 +1,39 @@
 [
  {
+  "found": 1797926531.9877098,
+  "ts": 1797924982,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Co-Partnership | YEEP в Boosta, віддалено",
+  "pos": "SEO Co-Partnership | YEEP",
+  "url": "https://jobs.dou.ua/companies/boosta/vacancies/378214/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Boosta",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/boosta/vacancies/378214/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1797924727.5061717,
   "ts": 1797924601.0,
   "hits": [
@@ -11936,37 +11970,5 @@
   "skip": "",
   "also": [],
   "applied": false
- },
- {
-  "found": 1796364126.3555017,
-  "ts": 1796363145,
-  "hits": [
-   "seo",
-   "organic growth"
-  ],
-  "title": "SEO Specialist",
-  "pos": "SEO Specialist",
-  "url": "https://djinni.co/jobs/856391-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "FireMinds Tech",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "закрита на джерелі",
-  "also": [],
-  "applied": false,
-  "checked": 1796824927.7486517,
-  "closed": true
  }
 ]
