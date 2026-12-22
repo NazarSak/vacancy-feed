@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797940920.5755002,
+  "ts": 1797939512,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Operations Specialist",
+  "pos": "SEO Operations Specialist",
+  "url": "https://djinni.co/jobs/863379-seo-operations-specialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "RedCore",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797935528.362745,
   "ts": 1797934562,
   "hits": [
@@ -476,7 +505,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797863415.7609274,
@@ -764,7 +793,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797849132.0124166,
@@ -5052,7 +5081,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797246132.2128448,
@@ -5084,7 +5113,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797246132.2128448,
@@ -5151,7 +5180,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797242526.8287897,
@@ -5850,7 +5879,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797175925.5914338,
@@ -6526,7 +6555,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1797055327.3677764,
@@ -11428,7 +11457,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797915728.6526089
+  "checked": 1797940920.5758178
  },
  {
   "found": 1796387526.9389844,
@@ -11944,35 +11973,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796373124.9228525,
-  "ts": 1796372637,
-  "hits": [
-   "seo"
-  ],
-  "title": "Middle SEO Specialist (iGaming)",
-  "pos": "Middle SEO Specialist (iGaming)",
-  "url": "https://djinni.co/jobs/851044-middle-seo-specialist-igaming/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Gambeat",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: дроп-домен",
   "also": [],
   "applied": false
  }
