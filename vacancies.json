@@ -1,5 +1,65 @@
 [
  {
+  "found": 1797969733.8269122,
+  "ts": 1797969172,
+  "hits": [
+   "content marketing",
+   "content marketer",
+   "copywriter*"
+  ],
+  "title": "Growth Content Marketer \\ Creative Growth Marketing",
+  "pos": "Growth Content Marketer \\ Creative Growth Marketing",
+  "url": "https://djinni.co/jobs/833767-growth-content-marketer-creative-growth-marke/",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Djinni Marketing",
+  "location": "",
+  "company": "Otake Inc.",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 1 р.",
+  "english": "B2",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1797969733.8269122,
+  "ts": 1797969022,
+  "hits": [
+   "seo"
+  ],
+  "title": "Запрос на аудит, редизайн и SEO-оптимизацию интернет-магазина (литовский язык)",
+  "pos": "Запрос на аудит, редизайн и SEO-оптимизацию интернет-магазина (литовский язык)",
+  "url": "https://freelancehunt.com/project/zapros-na-audit-redizayn-seo-optimizatsiyu/1670602.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797951732.7910805,
   "ts": 1797950802,
   "hits": [
@@ -11917,69 +11977,6 @@
   "lang": "EN",
   "kind": "job",
   "skip": "сірі методи: dropped domain",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796378523.856477,
-  "ts": 1796241747.0,
-  "hits": [
-   "seo",
-   "copywriter*"
-  ],
-  "title": "Freelance Copywriter",
-  "pos": "Freelance Copywriter",
-  "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Remotive",
-  "location": "Worldwide",
-  "company": "Coalition Technologies ",
-  "salary": "$20k -$35k",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1797957128.0739613
- },
- {
-  "found": 1796376726.3043807,
-  "ts": 1796376399,
-  "hits": [
-   "seo",
-   "copywriter*"
-  ],
-  "title": "Website Page Copywriter Needed Urgently",
-  "pos": "Website Page Copywriter Needed Urgently",
-  "url": "https://www.freelancer.com/projects/seo/Website-Page-Copywriter-Needed-Urgently",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "250–750 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
   "also": [],
   "applied": false
  }
