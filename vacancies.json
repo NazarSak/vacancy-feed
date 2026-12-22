@@ -1,5 +1,34 @@
 [
  {
+  "found": 1797942728.6357265,
+  "ts": 1797942286,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Promotional Study Content Writer",
+  "pos": "Promotional Study Content Writer",
+  "url": "https://www.freelancer.com/projects/content-creation/Promotional-Study-Content-Writer",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "30–250 EUR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1797940920.5755002,
   "ts": 1797939512,
   "hits": [
@@ -823,7 +852,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1797849132.0124166,
@@ -2847,7 +2876,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1797438728.8606308,
@@ -6525,7 +6554,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1797060727.7921402,
@@ -6883,7 +6912,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1797004931.7234128,
@@ -7451,7 +7480,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1796907726.5882304,
@@ -8918,7 +8947,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1796718720.2133355,
@@ -9717,7 +9746,7 @@
    }
   ],
   "applied": false,
-  "checked": 1797917522.051855
+  "checked": 1797942728.6360621
  },
  {
   "found": 1796639522.773781,
@@ -11002,7 +11031,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1797919328.327187
+  "checked": 1797942728.6360621
  },
  {
   "found": 1796401923.723497,
@@ -11942,35 +11971,6 @@
   "cases": false,
   "employment": "",
   "lang": "UA/RU",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796374930.190386,
-  "ts": 1796373457,
-  "hits": [
-   "seo"
-  ],
-  "title": "E-Commerce SEO & Checkout Optimization",
-  "pos": "E-Commerce SEO & Checkout Optimization",
-  "url": "https://www.freelancer.com/projects/google-analytics/Commerce-SEO-Checkout-Optimization",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
-  "format": "remote",
-  "exp": "",
-  "english": "Intermediate",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
   "kind": "freelance",
   "skip": "",
   "also": [],
