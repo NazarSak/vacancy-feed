@@ -1,5 +1,68 @@
 [
  {
+  "found": 1798039954.086821,
+  "ts": 1798039319,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO-продвижение (линкбилдинг / аутрич) для мультиязычного сайта",
+  "pos": "SEO-продвижение (линкбилдинг / аутрич) для мультиязычного сайта",
+  "url": "https://freelancehunt.com/project/seo-prosuvannya-linkbuilding-outreach-dlya-multimovnogo/1670697.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "аутріч / лінкбілдинг: линкбилд",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1798039954.086821,
+  "ts": 1798038637,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Consultant (Freelance) | Maranello в Boosta, віддалено",
+  "pos": "SEO Consultant (Freelance) | Maranello",
+  "url": "https://jobs.dou.ua/companies/boosta/vacancies/383630/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "Boosta",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/boosta/vacancies/383630/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1798038130.7942815,
   "ts": 1798036904,
   "hits": [
@@ -730,7 +793,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797949931.1005378,
@@ -1004,7 +1067,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797924727.5061717,
@@ -1393,7 +1456,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797863415.7609274,
@@ -1458,10 +1521,11 @@
   "employment": "",
   "lang": "EN",
   "kind": "job",
-  "skip": "",
+  "skip": "закрита на джерелі",
   "also": [],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824,
+  "closed": true
  },
  {
   "found": 1797863415.7609274,
@@ -1493,7 +1557,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797863415.7609274,
@@ -3263,7 +3327,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797510725.6903944,
@@ -4460,7 +4524,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797352328.214126,
@@ -4876,7 +4940,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798018332.3517437
+  "checked": 1798039954.0872824
  },
  {
   "found": 1797328923.0789099,
@@ -11905,67 +11969,6 @@
   "location": "",
   "company": "",
   "salary": "15–25 CAD за годину",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796398341.1960201,
-  "ts": 1796397826,
-  "hits": [
-   "seo",
-   "seo-спеціаліст*"
-  ],
-  "title": "Head of SEO",
-  "pos": "Head of SEO",
-  "url": "https://djinni.co/jobs/861193-head-of-seo/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Lead Team IT",
-  "salary": "",
-  "format": "",
-  "exp": "від 3 р.",
-  "english": "B1",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "рівень: head",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796398341.1960201,
-  "ts": 1796397269,
-  "hits": [
-   "seo",
-   "content writer"
-  ],
-  "title": "Tech Blog Content Writer Needed",
-  "pos": "Tech Blog Content Writer Needed",
-  "url": "https://www.freelancer.com/projects/technical-writing/Tech-Blog-Content-Writer-Needed-40850481",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "250–750 USD",
   "format": "",
   "exp": "",
   "english": "",
