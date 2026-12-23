@@ -1,5 +1,68 @@
 [
  {
+  "found": 1798027328.8649852,
+  "ts": 1798026444,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO for High-Profit Products",
+  "pos": "SEO for High-Profit Products",
+  "url": "https://www.freelancer.com/projects/keyword-research/SEO-for-High-Profit-Products",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "12500–37500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1798027328.8649852,
+  "ts": 1798025618,
+  "hits": [
+   "seo"
+  ],
+  "title": "Content Operations Specialist (SEO) в BetterMe, віддалено",
+  "pos": "Content Operations Specialist (SEO)",
+  "url": "https://jobs.dou.ua/companies/betterme/vacancies/380453/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "BetterMe",
+  "salary": "",
+  "format": "remote",
+  "exp": "1+ year of experience",
+  "english": "B2",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "part-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/betterme/vacancies/380453/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1798023744.416178,
   "ts": 1798022794,
   "hits": [
@@ -3641,7 +3704,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1797418929.2200563,
@@ -4398,7 +4461,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1797337924.6493733,
@@ -4457,7 +4520,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1797334335.5871398,
@@ -4487,7 +4550,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1797332540.2179334,
@@ -5141,7 +5204,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1797269523.3674185,
@@ -7563,7 +7626,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1796992324.9951186,
@@ -8040,7 +8103,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1796896925.3441925,
@@ -8523,7 +8586,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798005727.6700697
+  "checked": 1798027328.8654451
  },
  {
   "found": 1796826722.9114287,
@@ -11918,72 +11981,5 @@
   "skip": "сірі методи: dropped domain",
   "also": [],
   "applied": false
- },
- {
-  "found": 1796387526.9389844,
-  "ts": 1796386536,
-  "hits": [
-   "seo",
-   "seo-спеціаліст*"
-  ],
-  "title": "SEO-спеціаліст #1 telegram застосунку (Google / Telegram / AI-пошук) в Romaniuk Consulting, $1500–2000, Київ, за кордоном, віддалено",
-  "pos": "SEO-спеціаліст #1 telegram застосунку (Google / Telegram / AI-пошук)",
-  "url": "https://jobs.dou.ua/companies/hrstaff/vacancies/381982/?utm_source=jobsrss",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "DOU SEO",
-  "location": "",
-  "company": "Romaniuk Consulting",
-  "salary": "$1500–2000",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": true,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "закрита на джерелі",
-  "also": [
-   {
-    "source": "DOU (віддалено)",
-    "url": "https://jobs.dou.ua/companies/hrstaff/vacancies/381982/?utm_source=jobsrss"
-   }
-  ],
-  "applied": false,
-  "checked": 1797285722.3957875,
-  "closed": true
- },
- {
-  "found": 1796387526.9389844,
-  "ts": 1796386140.0,
-  "hits": [
-   "seo"
-  ],
-  "title": "Middle / Senior SEO | iGaming",
-  "pos": "Middle / Senior SEO | iGaming",
-  "url": "https://t.me/partnerkin_job/4029",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "TG: Партнеркин (iGaming)",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1798011133.3495412
  }
 ]
