@@ -1,5 +1,35 @@
 [
  {
+  "found": 1798014726.172408,
+  "ts": 1798012998,
+  "hits": [
+   "seo",
+   "organic growth"
+  ],
+  "title": "Boost SEO for Global Rankings",
+  "pos": "Boost SEO for Global Rankings",
+  "url": "https://www.freelancer.com/projects/keyword-research/Boost-SEO-for-Global-Rankings",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "30–250 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798012928.6021953,
   "ts": 1798011248,
   "hits": [
@@ -11950,36 +11980,6 @@
   "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796382119.8019838,
-  "ts": 1796381506,
-  "hits": [
-   "seo",
-   "organic growth"
-  ],
-  "title": "SEO Manager",
-  "pos": "SEO Manager",
-  "url": "https://djinni.co/jobs/861105-seo-manager/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "PlaySource",
-  "salary": "$1500–2500",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "Pre-Intermediate",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
   "also": [],
   "applied": false
  }
