@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798030927.1582265,
+  "ts": 1798030727,
+  "hits": [
+   "seo"
+  ],
+  "title": "WordPress SEO / AEO / GEO Optimisation + Frappe TMS Integration (Singapore)",
+  "pos": "WordPress SEO / AEO / GEO Optimisation + Frappe TMS Integration (Singapore)",
+  "url": "https://www.freelancer.com/projects/wordpress/WordPress-SEO-AEO-GEO-Optimisation",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "300–600 SGD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798029125.7383,
   "ts": 1798029034,
   "hits": [
@@ -3001,7 +3030,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1797521532.5886903,
@@ -3832,7 +3861,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1797413529.5353475,
@@ -4422,7 +4451,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1797345130.541782,
@@ -4455,7 +4484,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1797341516.3418655,
@@ -5698,7 +5727,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1797246132.2128448,
@@ -8825,7 +8854,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1796803321.5127401,
@@ -8915,7 +8944,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1796794317.6624048,
@@ -10214,7 +10243,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798007527.5452
+  "checked": 1798030927.1586103
  },
  {
   "found": 1796644924.9416144,
@@ -11952,36 +11981,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796391121.1519535,
-  "ts": 1796390576,
-  "hits": [
-   "content manager",
-   "content marketing"
-  ],
-  "title": "Senior Content Manager в IPbnb, віддалено",
-  "pos": "Senior Content Manager",
-  "url": "https://jobs.dou.ua/companies/ipbnb/vacancies/381997/?utm_source=jobsrss",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "DOU (віддалено)",
-  "location": "",
-  "company": "IPbnb",
-  "salary": "",
-  "format": "remote",
-  "exp": "4+ years of experience",
-  "english": "advanced",
-  "test": true,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: senior",
   "also": [],
   "applied": false
  }
