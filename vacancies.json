@@ -1,5 +1,63 @@
 [
  {
+  "found": 1798023744.416178,
+  "ts": 1798022794,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Team Lead",
+  "pos": "SEO Team Lead",
+  "url": "https://djinni.co/jobs/863522-seo-team-lead/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Elbax",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 3 р.",
+  "english": "",
+  "test": false,
+  "portfolio": true,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1798023744.416178,
+  "ts": 1798022074,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO спеціаліст",
+  "pos": "SEO спеціаліст",
+  "url": "https://djinni.co/jobs/611376-seo-spetsialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Webpromo",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "Intermediate",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798020128.5860875,
   "ts": 1798018903,
   "hits": [
@@ -11927,63 +11985,5 @@
   "also": [],
   "applied": false,
   "checked": 1798011133.3495412
- },
- {
-  "found": 1796387526.9389844,
-  "ts": 1796385843,
-  "hits": [
-   "content writer"
-  ],
-  "title": "Natural Indian Beauty Content Writer",
-  "pos": "Natural Indian Beauty Content Writer",
-  "url": "https://www.freelancer.com/projects/article-writing/Natural-Indian-Beauty-Content-Writer",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "100–400 INR за годину",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796385720.195097,
-  "ts": 1796385178,
-  "hits": [
-   "seo"
-  ],
-  "title": "US, UK and Australia Based SEO Project Finder (50% Commission)",
-  "pos": "US, UK and Australia Based SEO Project Finder (50% Commission)",
-  "url": "https://www.freelancer.com/projects/lead-generation/Australia-Based-SEO-Project-Finder",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "3000–5000 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
  }
 ]
