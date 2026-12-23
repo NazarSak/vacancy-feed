@@ -1,5 +1,41 @@
 [
  {
+  "found": 1798043534.41751,
+  "ts": 1798041852,
+  "hits": [
+   "seo",
+   "content manager"
+  ],
+  "title": "Marketing Content Manager в LOGITY TECH, віддалено",
+  "pos": "Marketing Content Manager",
+  "url": "https://jobs.dou.ua/companies/logity-tech/vacancies/383641/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU Marketing (віддалено)",
+  "location": "",
+  "company": "LOGITY TECH",
+  "salary": "",
+  "format": "remote",
+  "exp": "At least 2 years",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/logity-tech/vacancies/383641/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1798039954.086821,
   "ts": 1798039319,
   "hits": [
@@ -5811,7 +5847,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798021932.5049481
+  "checked": 1798043534.4181416
  },
  {
   "found": 1797253323.686769,
@@ -11949,36 +11985,6 @@
   "lang": "UA/RU",
   "kind": "job",
   "skip": "не SEO-профіль: aso",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796401923.723497,
-  "ts": 1796400366,
-  "hits": [
-   "content specialist",
-   "content strategist"
-  ],
-  "title": "Instagram Content Strategist & Video Editor for Real Estate — Audience Growth and Lead Generation",
-  "pos": "Instagram Content Strategist & Video Editor for Real Estate — Audience Growth and Lead Generation",
-  "url": "https://www.freelancer.com/projects/social-media-management/Instagram-Lead-Gen-Content-Specialist",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "15–25 CAD за годину",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
   "also": [],
   "applied": false
  }
