@@ -1,5 +1,63 @@
 [
  {
+  "found": 1798032734.4110324,
+  "ts": 1798031578,
+  "hits": [
+   "seo"
+  ],
+  "title": "Group Lead SEO",
+  "pos": "Group Lead SEO",
+  "url": "https://djinni.co/jobs/863555-group-lead-seo/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "RedCore",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 5 р.",
+  "english": "B2",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "рівень: lead",
+  "also": [],
+  "applied": false
+ },
+ {
+  "found": 1798032734.4110324,
+  "ts": 1798030986,
+  "hits": [
+   "seo"
+  ],
+  "title": "Virtasant: Growth Engineer - SEO, SEM & AI Search",
+  "pos": "Growth Engineer - SEO, SEM & AI Search",
+  "url": "https://weworkremotely.com/remote-jobs/virtasant-growth-engineer-seo-sem-ai-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "We Work Remotely",
+  "location": "",
+  "company": "Virtasant",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798030927.1582265,
   "ts": 1798030727,
   "hits": [
@@ -703,7 +761,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797935528.362745,
@@ -1183,7 +1241,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797863415.7609274,
@@ -1502,7 +1560,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797849132.0124166,
@@ -5760,7 +5818,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797246132.2128448,
@@ -5792,7 +5850,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797246132.2128448,
@@ -5859,7 +5917,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797242526.8287897,
@@ -6558,7 +6616,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797175925.5914338,
@@ -7234,7 +7292,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798009339.9890394
+  "checked": 1798032734.4119525
  },
  {
   "found": 1797055327.3677764,
@@ -11918,67 +11976,6 @@
   "cases": false,
   "employment": "",
   "lang": "UA/RU",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796392926.0295336,
-  "ts": 1796124340,
-  "hits": [
-   "seo",
-   "seo-спеціаліст*",
-   "копірайтер*"
-  ],
-  "title": "Senior SEO Specialist (Gambling)",
-  "pos": "Senior SEO Specialist (Gambling)",
-  "url": "https://djinni.co/jobs/860590-senior-seo-specialist-gambling/",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Traffic Jet",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "рівень: senior",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796391121.1519535,
-  "ts": 1796390809,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO Authority Growth Partner",
-  "pos": "SEO Authority Growth Partner",
-  "url": "https://www.freelancer.com/projects/content-marketing/SEO-Authority-Growth-Partner",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "30–250 USD",
-  "format": "office",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
   "kind": "freelance",
   "skip": "",
   "also": [],
