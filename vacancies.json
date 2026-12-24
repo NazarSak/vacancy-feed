@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798133535.6379845,
+  "ts": 1798133397,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Keyword Ranking Improvement",
+  "pos": "SEO Keyword Ranking Improvement",
+  "url": "https://www.freelancer.com/projects/keyword-research/SEO-Keyword-Ranking-Improvement",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "100–400 INR за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "сірі методи: grey hat",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798129925.8307545,
   "ts": 1798129778,
   "hits": [
@@ -390,7 +419,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798111922.040182
+  "checked": 1798133535.6384327
  },
  {
   "found": 1798039954.086821,
@@ -6140,7 +6169,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798111922.040182
+  "checked": 1798133535.6384327
  },
  {
   "found": 1797255128.6995168,
@@ -6208,7 +6237,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798111922.040182
+  "checked": 1798133535.6384327
  },
  {
   "found": 1797253323.686769,
@@ -11959,35 +11988,6 @@
   "english": "",
   "test": false,
   "portfolio": true,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796477519.9788537,
-  "ts": 1796476828,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO and Organic Traffic on my website.",
-  "pos": "SEO and Organic Traffic on my website.",
-  "url": "https://www.freelancer.com/projects/keyword-research/SEO-Organic-Traffic-website",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
   "cases": false,
   "employment": "",
   "lang": "EN",
