@@ -1,5 +1,35 @@
 [
  {
+  "found": 1798142522.5133617,
+  "ts": 1798142177,
+  "hits": [
+   "seo",
+   "organic growth"
+  ],
+  "title": "Global SEO, GEO & AEO Growth",
+  "pos": "Global SEO, GEO & AEO Growth",
+  "url": "https://www.freelancer.com/projects/seo/Global-SEO-GEO-AEO-Growth",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798137122.2564147,
   "ts": 1798137049,
   "hits": [
@@ -11962,35 +11992,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796482990.9075534,
-  "ts": 1796481605,
-  "hits": [
-   "seo"
-  ],
-  "title": "Silverback Strategies: SEO Team Lead",
-  "pos": "SEO Team Lead",
-  "url": "https://weworkremotely.com/remote-jobs/silverback-strategies-seo-team-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "We Work Remotely",
-  "location": "",
-  "company": "Silverback Strategies",
-  "salary": "",
-  "format": "remote",
-  "exp": "5+ years of SEO experience",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: lead",
   "also": [],
   "applied": false
  }
