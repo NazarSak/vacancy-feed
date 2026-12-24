@@ -1,5 +1,36 @@
 [
  {
+  "found": 1798120927.4596815,
+  "ts": 1798119469,
+  "hits": [
+   "seo",
+   "content writer"
+  ],
+  "title": "Senior SEO Competitor Strategy Consultant 120 per hour",
+  "pos": "Senior SEO Competitor Strategy Consultant 120 per hour",
+  "url": "https://www.freelancer.com/projects/competitor-analysis/Senior-SEO-Competitor-Strategy",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "120–130 EUR за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798119119.7455952,
   "ts": 1798118888,
   "hits": [
@@ -633,7 +664,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1798023744.416178,
@@ -4279,7 +4310,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1797418929.2200563,
@@ -5036,7 +5067,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1797337924.6493733,
@@ -5095,7 +5126,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1797334335.5871398,
@@ -5125,7 +5156,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1797332540.2179334,
@@ -5779,7 +5810,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1797269523.3674185,
@@ -8202,7 +8233,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1796992324.9951186,
@@ -8679,7 +8710,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798097532.5127835
+  "checked": 1798120927.4600463
  },
  {
   "found": 1796896925.3441925,
@@ -11961,35 +11992,6 @@
   "lang": "EN",
   "kind": "job",
   "skip": "локація: тільки USA",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796455921.1895988,
-  "ts": 1796455740,
-  "hits": [
-   "seo"
-  ],
-  "title": "Targeted SEO for Trading Site",
-  "pos": "Targeted SEO for Trading Site",
-  "url": "https://www.freelancer.com/projects/keyword-research/Targeted-SEO-for-Trading-Site",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "250–750 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
   "also": [],
   "applied": false
  }
