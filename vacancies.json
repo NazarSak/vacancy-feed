@@ -1,5 +1,35 @@
 [
  {
+  "found": 1798101128.5185783,
+  "ts": 1798100319,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO Specialist",
+  "pos": "SEO Specialist",
+  "url": "https://djinni.co/jobs/829367-seo-specialist/",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Perspective",
+  "salary": "",
+  "format": "remote",
+  "exp": "від 2 р.",
+  "english": "B2",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "part-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798088534.9766283,
   "ts": 1798088119,
   "hits": [
@@ -10610,7 +10640,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798077718.9070501
+  "checked": 1798101128.5189989
  },
  {
   "found": 1796644924.9416144,
@@ -11949,35 +11979,6 @@
   "location": "",
   "company": "",
   "salary": "25–50 USD за годину",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796419922.5792377,
-  "ts": 1796418196,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO for Shipping Leads and Calls - New",
-  "pos": "SEO for Shipping Leads and Calls - New",
-  "url": "https://www.freelancer.com/projects/internet-marketing/SEO-for-Shipping-Leads-Calls",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "375–750 USD",
   "format": "",
   "exp": "",
   "english": "",
