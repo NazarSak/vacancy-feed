@@ -1,5 +1,36 @@
 [
  {
+  "found": 1798236127.090554,
+  "ts": 1798234617,
+  "hits": [
+   "seo",
+   "content writer"
+  ],
+  "title": "Entry level content writer and blog writer...",
+  "pos": "Entry level content writer and blog writer...",
+  "url": "https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40883583",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798230729.1805365,
   "ts": 1798230020,
   "hits": [
@@ -1133,7 +1164,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1798023744.416178,
@@ -4779,7 +4810,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1797418929.2200563,
@@ -5537,7 +5568,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1797337924.6493733,
@@ -5596,7 +5627,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1797334335.5871398,
@@ -5626,7 +5657,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1797332540.2179334,
@@ -6280,7 +6311,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1797269523.3674185,
@@ -8703,7 +8734,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1796992324.9951186,
@@ -9180,7 +9211,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798212731.4292417
+  "checked": 1798236127.0909476
  },
  {
   "found": 1796896925.3441925,
@@ -11953,35 +11984,6 @@
   "location": "",
   "company": "",
   "salary": "250–750 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796545921.107915,
-  "ts": 1796544312,
-  "hits": [
-   "content manager"
-  ],
-  "title": "Social Media Brand and Content Manager",
-  "pos": "Social Media Brand and Content Manager",
-  "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Brand-Content-Manager",
-  "cats": [
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
   "format": "",
   "exp": "",
   "english": "",
