@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798358529.4287455,
+  "ts": 1798357950,
+  "hits": [
+   "seo"
+  ],
+  "title": "Local SEO for Home Services",
+  "pos": "Local SEO for Home Services",
+  "url": "https://www.freelancer.com/projects/google-website-optimizer/Local-SEO-for-Home-Services",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "2–8 USD за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798347731.545893,
   "ts": 1798346793,
   "hits": [
@@ -1303,7 +1332,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1798038130.7942815,
@@ -2039,7 +2068,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1797949931.1005378,
@@ -2313,7 +2342,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1797924727.5061717,
@@ -2702,7 +2731,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1797863415.7609274,
@@ -2803,7 +2832,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1797863415.7609274,
@@ -4573,7 +4602,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1797510725.6903944,
@@ -5770,7 +5799,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1797352328.214126,
@@ -11853,7 +11882,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798335122.4704144
+  "checked": 1798358529.429138
  },
  {
   "found": 1796639522.773781,
@@ -11969,35 +11998,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796634126.2384653,
-  "ts": 1796632791,
-  "hits": [
-   "seo"
-  ],
-  "title": "Team lead of SEO (iGaming)",
-  "pos": "Team lead of SEO (iGaming)",
-  "url": "https://djinni.co/jobs/856959-team-lead-of-seo-igaming/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Elbax",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 3 р.",
-  "english": "",
-  "test": false,
-  "portfolio": true,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: lead",
   "also": [],
   "applied": false
  }
