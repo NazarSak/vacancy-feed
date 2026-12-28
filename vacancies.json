@@ -1,5 +1,36 @@
 [
  {
+  "found": 1798457526.341112,
+  "ts": 1798456179,
+  "hits": [
+   "seo",
+   "content editor"
+  ],
+  "title": "Content Editor (Cybersecurity) в TechMagic, Львів, віддалено",
+  "pos": "Content Editor (Cybersecurity)",
+  "url": "https://jobs.dou.ua/companies/techmagic/vacancies/377835/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU (віддалено)",
+  "location": "",
+  "company": "TechMagic",
+  "salary": "",
+  "format": "remote",
+  "exp": "2+ years of B2B content experience",
+  "english": "Upper-intermediate",
+  "test": true,
+  "portfolio": false,
+  "cases": true,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798453926.1639965,
   "ts": 1798453299,
   "hits": [
@@ -8268,7 +8299,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798434160.8638153
+  "checked": 1798457526.341418
  },
  {
   "found": 1797235329.3844142,
@@ -11965,35 +11996,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796713332.8782763,
-  "ts": 1796711922,
-  "hits": [
-   "seo"
-  ],
-  "title": "Senior SEO Specialist",
-  "pos": "Senior SEO Specialist",
-  "url": "https://djinni.co/jobs/841241-senior-seo-specialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "TrafficConnect",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 3 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "рівень: senior",
   "also": [],
   "applied": false
  }
