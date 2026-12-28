@@ -1,5 +1,36 @@
 [
  {
+  "found": 1798500743.7649662,
+  "ts": 1798499148,
+  "hits": [
+   "seo",
+   "контент-менеджер*"
+  ],
+  "title": "Контент-менеджер для наполнения немецкоязычных сайтов — WordPress / Laravel / SEO",
+  "pos": "Контент-менеджер для наполнения немецкоязычных сайтов — WordPress / Laravel / SEO",
+  "url": "https://freelancehunt.com/project/kontent-menedzher-dlya-napovnennya-nimetskomovnih-saytiv/1671255.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798497121.467161,
   "ts": 1798496659,
   "hits": [
@@ -387,7 +418,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798479143.730061
+  "checked": 1798500743.7653258
  },
  {
   "found": 1798453926.1639965,
@@ -8658,7 +8689,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798479143.730061
+  "checked": 1798500743.7653258
  },
  {
   "found": 1797235329.3844142,
@@ -11957,35 +11988,6 @@
   "english": "",
   "test": false,
   "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796736722.8166,
-  "ts": 1796736582,
-  "hits": [
-   "seo"
-  ],
-  "title": "Canadian SEO Training and Growth Expert",
-  "pos": "Canadian SEO Training and Growth Expert",
-  "url": "https://www.freelancer.com/projects/training/Canadian-SEO-Training-Growth-Expert",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "30–250 CAD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": true,
   "cases": false,
   "employment": "",
   "lang": "EN",
