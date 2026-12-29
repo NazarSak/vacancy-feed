@@ -1,5 +1,38 @@
 [
  {
+  "found": 1798531324.0489793,
+  "ts": 1798530182,
+  "hits": [
+   "seo",
+   "content manager",
+   "копірайтер*",
+   "контент-менеджер*"
+  ],
+  "title": "SEO Content Manager",
+  "pos": "SEO Content Manager",
+  "url": "https://djinni.co/jobs/863865-seo-content-manager/",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Djinni SEO",
+  "location": "",
+  "company": "Авеб",
+  "salary": "",
+  "format": "hybrid",
+  "exp": "від 6 міс.",
+  "english": "",
+  "test": true,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "формат: гібрид",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798529521.133013,
   "ts": 1798528274,
   "hits": [
@@ -2903,7 +2936,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1798023744.416178,
@@ -6549,7 +6582,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1797418929.2200563,
@@ -7307,7 +7340,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1797337924.6493733,
@@ -7366,7 +7399,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1797334335.5871398,
@@ -7396,7 +7429,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1797332540.2179334,
@@ -8050,7 +8083,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1797269523.3674185,
@@ -10474,7 +10507,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1796992324.9951186,
@@ -10951,7 +10984,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798507924.3634064
+  "checked": 1798531324.0493493
  },
  {
   "found": 1796896925.3441925,
@@ -11961,35 +11994,6 @@
   "cases": false,
   "employment": "",
   "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796751120.734891,
-  "ts": 1796750830,
-  "hits": [
-   "seo"
-  ],
-  "title": "Продвижение Art Novel Studio в США и Европе — AI-поиск (GEO), Google Ads, Meta Ads и SEO для Shopify - 400USD",
-  "pos": "Продвижение Art Novel Studio в США и Европе — AI-поиск (GEO), Google Ads, Meta Ads и SEO для Shopify - 400USD",
-  "url": "https://freelancehunt.com/project/prodvizhenie-art-novel-studio-ssha/1668663.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancehunt",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
   "also": [],
