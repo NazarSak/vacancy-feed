@@ -1,5 +1,40 @@
 [
  {
+  "found": 1798635731.05611,
+  "ts": 1798634317,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*"
+  ],
+  "title": "SEO в YoSiteUp, $500–1000, віддалено",
+  "pos": "SEO",
+  "url": "https://jobs.dou.ua/companies/yositeup/vacancies/383480/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "DOU SEO",
+  "location": "",
+  "company": "YoSiteUp",
+  "salary": "$500–1000",
+  "format": "remote",
+  "exp": "досвід у SEO від 1 року",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/yositeup/vacancies/383480/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1798633926.1557527,
   "ts": 1798632466,
   "hits": [
@@ -11955,35 +11990,6 @@
   "location": "",
   "company": "",
   "salary": "30–250 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796821326.5909753,
-  "ts": 1796820906,
-  "hits": [
-   "seo"
-  ],
-  "title": "Optimize Criclive.in Performance and SEO",
-  "pos": "Optimize Criclive.in Performance and SEO",
-  "url": "https://www.freelancer.com/projects/frontend-development/Optimize-Criclive-Performance-SEO",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "500000–1e+06 INR",
   "format": "",
   "exp": "",
   "english": "",
