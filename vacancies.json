@@ -1,5 +1,36 @@
 [
  {
+  "found": 1798655531.1452608,
+  "ts": 1798654515,
+  "hits": [
+   "seo",
+   "копирайтер*"
+  ],
+  "title": "3 SEO-статьи на немецком языке",
+  "pos": "3 SEO-статьи на немецком языке",
+  "url": "https://freelancehunt.com/project/seo-statey-nimetskoyu-movoyu/1671503.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "Freelancehunt",
+  "location": "",
+  "company": "",
+  "salary": "",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798651929.7563012,
   "ts": 1798650976,
   "hits": [
@@ -181,7 +212,8 @@
   "kind": "job",
   "skip": "",
   "also": [],
-  "applied": false
+  "applied": false,
+  "checked": 1798655531.145659
  },
  {
   "found": 1798630331.2755592,
@@ -3994,7 +4026,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1797949931.1005378,
@@ -4268,7 +4300,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1797924727.5061717,
@@ -4657,7 +4689,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1797863415.7609274,
@@ -4758,7 +4790,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1797863415.7609274,
@@ -6528,7 +6560,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1797510725.6903944,
@@ -7726,7 +7758,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1797352328.214126,
@@ -11544,7 +11576,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798632125.3904052
+  "checked": 1798655531.145659
  },
  {
   "found": 1796907726.5882304,
@@ -11972,35 +12004,6 @@
   "lang": "UA/RU",
   "kind": "job",
   "skip": "сірі методи: pbn",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796842930.1001222,
-  "ts": 1796841133,
-  "hits": [
-   "seo"
-  ],
-  "title": "Keeper Security: Senior SEO/GEO Specialist",
-  "pos": "Senior SEO/GEO Specialist",
-  "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-seo-geo-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "We Work Remotely",
-  "location": "",
-  "company": "Keeper Security",
-  "salary": "",
-  "format": "hybrid",
-  "exp": "5+ years of experience",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "job",
-  "skip": "рівень: senior",
   "also": [],
   "applied": false
  }
