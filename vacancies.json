@@ -1,5 +1,38 @@
 [
  {
+  "found": 1798648195.38966,
+  "ts": 1798645236,
+  "hits": [
+   "seo",
+   "seo-спеціаліст*",
+   "content writer",
+   "copywriter*"
+  ],
+  "title": "AI Content Writer в Traffband, $1000–2000, віддалено",
+  "pos": "AI Content Writer",
+  "url": "https://jobs.dou.ua/companies/traffband/vacancies/383963/?utm_source=jobsrss",
+  "cats": [
+   "🔎 SEO",
+   "✍️ Контент"
+  ],
+  "source": "DOU (віддалено)",
+  "location": "",
+  "company": "Traffband",
+  "salary": "$1000–2000",
+  "format": "remote",
+  "exp": "",
+  "english": "B1",
+  "test": false,
+  "portfolio": false,
+  "cases": true,
+  "employment": "",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798637522.3549807,
   "ts": 1798637437,
   "hits": [
@@ -2950,7 +2983,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798624927.7882483
+  "checked": 1798648195.3901665
  },
  {
   "found": 1798088534.9766283,
@@ -6349,7 +6382,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798624927.7882483
+  "checked": 1798648195.3901665
  },
  {
   "found": 1797521532.5886903,
@@ -7181,7 +7214,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798624927.7882483
+  "checked": 1798648195.3901665
  },
  {
   "found": 1797413529.5353475,
@@ -7771,7 +7804,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798624927.7882483
+  "checked": 1798648195.3901665
  },
  {
   "found": 1797345130.541782,
@@ -9049,7 +9082,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798624927.7882483
+  "checked": 1798648195.3901665
  },
  {
   "found": 1797246132.2128448,
@@ -11970,35 +12003,5 @@
   "skip": "",
   "also": [],
   "applied": false
- },
- {
-  "found": 1796828524.0085409,
-  "ts": 1796827230,
-  "hits": [
-   "seo"
-  ],
-  "title": "SEO/GEO-спеціаліст",
-  "pos": "SEO/GEO-спеціаліст",
-  "url": "https://djinni.co/jobs/861819-seo-geo-spetsialist/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "AMS Pilot",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 3 р.",
-  "english": "B2",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1798624927.7882483
  }
 ]
