@@ -1,5 +1,35 @@
 [
  {
+  "found": 1798660926.7028012,
+  "ts": 1798659439,
+  "hits": [
+   "seo",
+   "search engine optimization"
+  ],
+  "title": "Full-Stack SEO Growth Manager",
+  "pos": "Full-Stack SEO Growth Manager",
+  "url": "https://www.freelancer.com/projects/full-stack-development/Full-Stack-SEO-Growth-Manager",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 USD",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798655531.1452608,
   "ts": 1798654515,
   "hits": [
@@ -11975,36 +12005,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "сірі методи: doorway",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796846522.028089,
-  "ts": 1796845283,
-  "hits": [
-   "seo",
-   "seo-спеціаліст*"
-  ],
-  "title": "SEO (iGaming)",
-  "pos": "SEO (iGaming)",
-  "url": "https://djinni.co/jobs/859056-seo-igaming/",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "VRS Entertainment",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
   "also": [],
   "applied": false
  }
