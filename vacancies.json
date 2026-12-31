@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798718526.3207233,
+  "ts": 1798717685,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Urgently needs entry level content writer and blog writers",
+  "pos": "Urgently needs entry level content writer and blog writers",
+  "url": "https://www.freelancer.com/projects/blog-writing/Urgently-needs-entry-level-content",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "250–750 EUR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798714920.0715513,
   "ts": 1798713887,
   "hits": [
@@ -11962,37 +11991,5 @@
   "skip": "сірі методи: pbn",
   "also": [],
   "applied": true
- },
- {
-  "found": 1796902326.4332352,
-  "ts": 1796901029,
-  "hits": [
-   "seo",
-   "копірайтер*"
-  ],
-  "title": "SEO Specialist",
-  "pos": "SEO Specialist",
-  "url": "https://djinni.co/jobs/849289-seo-specialist/",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Elit-Web",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 2 р.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "",
-  "also": [],
-  "applied": false,
-  "checked": 1798713128.775748
  }
 ]
