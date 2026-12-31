@@ -1,5 +1,39 @@
 [
  {
+  "found": 1798720335.2166889,
+  "ts": 1798719162,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Content writer в QATestLab, Рівне, Хмельницький, за кордоном, віддалено",
+  "pos": "Content writer",
+  "url": "https://jobs.dou.ua/companies/qatestlab/vacancies/383992/?utm_source=jobsrss",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "DOU Marketing (віддалено)",
+  "location": "",
+  "company": "QATestLab",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "B2",
+  "test": false,
+  "portfolio": true,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "UA/RU",
+  "kind": "job",
+  "skip": "",
+  "also": [
+   {
+    "source": "DOU (віддалено)",
+    "url": "https://jobs.dou.ua/companies/qatestlab/vacancies/383992/?utm_source=jobsrss"
+   }
+  ],
+  "applied": false
+ },
+ {
   "found": 1798718526.3207233,
   "ts": 1798717685,
   "hits": [
@@ -3819,7 +3853,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1798030927.1582265,
@@ -4306,7 +4340,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797969733.8269122,
@@ -4527,7 +4561,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797935528.362745,
@@ -5007,7 +5041,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797863415.7609274,
@@ -5327,7 +5361,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797849132.0124166,
@@ -9588,7 +9622,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797246132.2128448,
@@ -9620,7 +9654,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797246132.2128448,
@@ -9687,7 +9721,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798696929.000412
+  "checked": 1798720335.2172382
  },
  {
   "found": 1797242526.8287897,
@@ -11960,36 +11994,5 @@
   "also": [],
   "applied": false,
   "checked": 1798700525.6909177
- },
- {
-  "found": 1796907726.5882304,
-  "ts": 1796906284,
-  "hits": [
-   "seo",
-   "копірайтер*"
-  ],
-  "title": "Junior SEO Specialist",
-  "pos": "Junior SEO Specialist",
-  "url": "https://djinni.co/jobs/861997-junior-seo-specialist/",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Djinni SEO",
-  "location": "",
-  "company": "Kraken Leads",
-  "salary": "",
-  "format": "remote",
-  "exp": "від 6 міс.",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "full-time",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: pbn",
-  "also": [],
-  "applied": true
  }
 ]
