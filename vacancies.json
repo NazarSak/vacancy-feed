@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798714920.0715513,
+  "ts": 1798713887,
+  "hits": [
+   "content writer"
+  ],
+  "title": "Content Writer Needed for Long-Term Writing Projects",
+  "pos": "Content Writer Needed for Long-Term Writing Projects",
+  "url": "https://www.freelancer.com/projects/content-creation/Content-Writer-Needed-for-Long",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "12500–37500 INR",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798709522.9706368,
   "ts": 1798708128,
   "hits": [
@@ -443,7 +472,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798693316.4924264
+  "checked": 1798714920.071815
  },
  {
   "found": 1798637522.3549807,
@@ -3398,7 +3427,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798693316.4924264
+  "checked": 1798714920.071815
  },
  {
   "found": 1798088534.9766283,
@@ -6797,7 +6826,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798693316.4924264
+  "checked": 1798714920.071815
  },
  {
   "found": 1797521532.5886903,
@@ -7629,7 +7658,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798693316.4924264
+  "checked": 1798714920.071815
  },
  {
   "found": 1797413529.5353475,
@@ -8219,7 +8248,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798693316.4924264
+  "checked": 1798714920.071815
  },
  {
   "found": 1797345130.541782,
@@ -9497,7 +9526,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798693316.4924264
+  "checked": 1798714920.071815
  },
  {
   "found": 1797246132.2128448,
@@ -11965,40 +11994,5 @@
   "also": [],
   "applied": false,
   "checked": 1798713128.775748
- },
- {
-  "found": 1796896925.3441925,
-  "ts": 1796895477,
-  "hits": [
-   "seo",
-   "seo-спеціаліст*"
-  ],
-  "title": "SEO TL | Maranello в Boosta, віддалено",
-  "pos": "SEO TL | Maranello",
-  "url": "https://jobs.dou.ua/companies/boosta/vacancies/375021/?utm_source=jobsrss",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "DOU SEO",
-  "location": "",
-  "company": "Boosta",
-  "salary": "",
-  "format": "remote",
-  "exp": "",
-  "english": "",
-  "test": true,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "job",
-  "skip": "сірі методи: дроп-домен",
-  "also": [
-   {
-    "source": "DOU (віддалено)",
-    "url": "https://jobs.dou.ua/companies/boosta/vacancies/375021/?utm_source=jobsrss"
-   }
-  ],
-  "applied": false
  }
 ]
