@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798819328.5454803,
+  "ts": 1798819078,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO AEO GEO and SXO for intelisync.io",
+  "pos": "SEO AEO GEO and SXO for intelisync.io",
+  "url": "https://www.freelancer.com/projects/content-strategy/SEO-AEO-GEO-SXO-for",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "750–1250 INR за годину",
+  "format": "",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798813921.9635434,
   "ts": 1798798540,
   "hits": [
@@ -1873,7 +1902,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798797712.901322
+  "checked": 1798819328.54597
  },
  {
   "found": 1798453926.1639965,
@@ -10109,7 +10138,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798797712.901322
+  "checked": 1798819328.54597
  },
  {
   "found": 1797237122.7146928,
@@ -10145,7 +10174,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798797712.901322
+  "checked": 1798819328.54597
  },
  {
   "found": 1797235329.3844142,
@@ -11960,35 +11989,6 @@
   "lang": "UA/RU",
   "kind": "freelance",
   "skip": "",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796968935.410153,
-  "ts": 1796967467,
-  "hits": [
-   "seo"
-  ],
-  "title": "Experienced SEO Expert Required for Adult-Oriented Website – Technical SEO and Compliance – 4-Month Project",
-  "pos": "Experienced SEO Expert Required for Adult-Oriented Website – Technical SEO and Compliance – 4-Month Project",
-  "url": "https://www.freelancer.com/projects/keyword-research/Experienced-SEO-Expert-Required-for",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "30–250 USD",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "небажана тематика: adult",
   "also": [],
   "applied": false
  }
