@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798813921.9635434,
+  "ts": 1798798540,
+  "hits": [
+   "content marketing"
+  ],
+  "title": "Content Marketing Strategist (Canada)",
+  "pos": "Content Marketing Strategist (Canada)",
+  "url": "https://jobicy.com/jobs/174188-content-marketing-strategist-canada",
+  "cats": [
+   "✍️ Контент"
+  ],
+  "source": "Jobicy SEO",
+  "location": "Canada",
+  "company": "",
+  "salary": "",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "",
+  "lang": "EN",
+  "kind": "job",
+  "skip": "локація: тільки Canada",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798810320.364599,
   "ts": 1798808665,
   "hits": [
@@ -836,7 +865,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1798630331.2755592,
@@ -4649,7 +4678,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797949931.1005378,
@@ -4923,7 +4952,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797924727.5061717,
@@ -5312,7 +5341,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797863415.7609274,
@@ -5413,7 +5442,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797863415.7609274,
@@ -7183,7 +7212,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797510725.6903944,
@@ -8381,7 +8410,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797352328.214126,
@@ -11631,7 +11660,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798790520.105568
+  "checked": 1798813921.963802
  },
  {
   "found": 1797004931.7234128,
@@ -11960,38 +11989,6 @@
   "lang": "EN",
   "kind": "freelance",
   "skip": "небажана тематика: adult",
-  "also": [],
-  "applied": false
- },
- {
-  "found": 1796963525.7684019,
-  "ts": 1796962965,
-  "hits": [
-   "seo",
-   "content writer",
-   "copywriter*"
-  ],
-  "title": "Bilingual Watch Blog Content Writer",
-  "pos": "Bilingual Watch Blog Content Writer",
-  "url": "https://www.freelancer.com/projects/blog-writing/Bilingual-Watch-Blog-Content-Writer",
-  "cats": [
-   "🔎 SEO",
-   "✍️ Контент"
-  ],
-  "source": "Freelancer.com",
-  "location": "",
-  "company": "",
-  "salary": "1500–12500 INR",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": true,
-  "employment": "",
-  "lang": "EN",
-  "kind": "freelance",
-  "skip": "",
   "also": [],
   "applied": false
  }
