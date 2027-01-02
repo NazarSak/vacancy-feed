@@ -1,5 +1,34 @@
 [
  {
+  "found": 1798898515.556224,
+  "ts": 1798898215,
+  "hits": [
+   "seo"
+  ],
+  "title": "SEO Specialists for Blog Traffic",
+  "pos": "SEO Specialists for Blog Traffic",
+  "url": "https://www.freelancer.com/projects/google-analytics/SEO-Specialists-for-Blog-Traffic",
+  "cats": [
+   "🔎 SEO"
+  ],
+  "source": "Freelancer.com",
+  "location": "",
+  "company": "",
+  "salary": "8–15 USD за годину",
+  "format": "remote",
+  "exp": "",
+  "english": "",
+  "test": false,
+  "portfolio": false,
+  "cases": false,
+  "employment": "full-time",
+  "lang": "EN",
+  "kind": "freelance",
+  "skip": "",
+  "also": [],
+  "applied": false
+ },
+ {
   "found": 1798894941.7365558,
   "ts": 1798894406,
   "hits": [
@@ -1060,7 +1089,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1798637522.3549807,
@@ -4015,7 +4044,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1798088534.9766283,
@@ -4532,7 +4561,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1798023744.416178,
@@ -8937,7 +8966,7 @@
    }
   ],
   "applied": false,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1797337924.6493733,
@@ -8996,7 +9025,7 @@
   "skip": "",
   "also": [],
   "applied": true,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1797334335.5871398,
@@ -9026,7 +9055,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1797332540.2179334,
@@ -9680,7 +9709,7 @@
   "skip": "",
   "also": [],
   "applied": false,
-  "checked": 1798876915.237689
+  "checked": 1798898515.556589
  },
  {
   "found": 1797269523.3674185,
@@ -11951,34 +11980,5 @@
   "also": [],
   "applied": false,
   "checked": 1798884122.1941156
- },
- {
-  "found": 1797004931.7234128,
-  "ts": 1797003982,
-  "hits": [
-   "seo"
-  ],
-  "title": "Протестировать сервис SEO и GEO аудита сайтов - 30 минут, - 400 грн (1-й) - 700UAH",
-  "pos": "Протестировать сервис SEO и GEO аудита сайтов - 30 минут, - 400 грн (1-й) - 700UAH",
-  "url": "https://freelancehunt.com/project/protestirovat-servis-seo-geo-audita/1669106.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-  "cats": [
-   "🔎 SEO"
-  ],
-  "source": "Freelancehunt",
-  "location": "",
-  "company": "",
-  "salary": "",
-  "format": "",
-  "exp": "",
-  "english": "",
-  "test": false,
-  "portfolio": false,
-  "cases": false,
-  "employment": "",
-  "lang": "UA/RU",
-  "kind": "freelance",
-  "skip": "",
-  "also": [],
-  "applied": false
  }
 ]
